@@ -1,7 +1,7 @@
 # processi
 Processi produttivi per il design
 
-**Sito:** https://lucamec.github.io/processi/
+**Sito:** https://luca-casarotto.github.io/processi/
 
 Sito statico in italiano con una scheda per ciascuna delle 73 tecnologie di produzione descritte in R. Thompson, *Manufacturing Processes for Design Professionals* (Thames & Hudson, London 2007), parti 1–4. È pensato per gli studenti del corso di laurea triennale in Design (L-4).
 
