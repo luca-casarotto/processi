@@ -1,0 +1,1908 @@
+{
+ "schema": 1,
+ "sito": "processi",
+ "aggiornato": "2026-12-09",
+ "descrizione": "Relazioni materiali–processi documentate dalle fonti di questo sito (Thompson 2007). Questo file è la fonte autorevole per queste relazioni; il sito gemello ne tiene una copia in relazioni/gemello/.",
+ "copertura": {
+  "stato": "prototipo",
+  "materiali": [
+   "abs",
+   "pp",
+   "pc",
+   "pmma",
+   "alluminio",
+   "acciaio-inox",
+   "faggio",
+   "vetro-sodocalcico",
+   "porcellana",
+   "titanio"
+  ],
+  "nota": "Prototipo di fase B: menzioni esplicite dei 10 materiali nel campo «Materiali» di tutte le 73 schede, lette a mano. Le voci restano «proposta» finché l’autore non le approva."
+ },
+ "relazioni": [
+  {
+   "id": "abs--termoformatura--thompson",
+   "materiale": "abs",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "31–33",
+    "testo": "i più comuni sono ABS, PET e PETG, PP, PC, HIPS e HDPE.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«i più comuni sono ABS, …»"
+   }
+  },
+  {
+   "id": "abs--galvanostegia--thompson",
+   "materiale": "abs",
+   "processo": "galvanostegia",
+   "ruolo": "substrato",
+   "qualifica": "condizionata",
+   "condizioni": "dopo uno strato chimico preliminare",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "364, 366",
+    "testo": "Alcune plastiche, soprattutto l'ABS, dopo uno strato chimico.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "abs--saldatura-ultrasuoni--thompson",
+   "materiale": "abs",
+   "processo": "saldatura-ultrasuoni",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "con sé stesso; talvolta con altri termoplastici amorfi",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "304",
+    "testo": "Tutti i termoplastici: amorfi come ABS, PMMA, PC e PS con se stessi e talvolta fra loro;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "abs--saldatura-vibrazione--thompson",
+   "materiale": "abs",
+   "processo": "saldatura-vibrazione",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "materiali uguali, oppure ABS, PMMA e PC fra loro",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "300–301",
+    "testo": "Solo materiali uguali, salvo ABS, PMMA e PC fra loro.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "abs--saldatura-fascio--thompson",
+   "materiale": "abs",
+   "processo": "saldatura-fascio",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "solo con la variante laser",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "288–290",
+    "testo": "Il laser salda anche termoplastici come PP, PE, ABS, POM e PMMA, e tessuti.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "abs--ribaditura--thompson",
+   "materiale": "abs",
+   "processo": "ribaditura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "316–317",
+    "testo": "Pezzi stampati a iniezione in PP, PE, ABS o PMMA, uniti a metallo o ad altri materiali.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "pezzi stampati a iniezione uniti a metallo o ad altri materiali"
+   }
+  },
+  {
+   "id": "pp--soffiaggio--thompson",
+   "materiale": "pp",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "23",
+    "testo": "EBM: PP, PE, PET, PVC;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "citato per soffiaggio per estrusione (EBM) e per iniezione (IBM)"
+   }
+  },
+  {
+   "id": "pp--termoformatura--thompson",
+   "materiale": "pp",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "31–33",
+    "testo": "i più comuni sono ABS, PET e PETG, PP, PC, HIPS e HDPE.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«i più comuni sono …, PP, …»"
+   }
+  },
+  {
+   "id": "pp--stampaggio-rotazionale--thompson",
+   "materiale": "pp",
+   "processo": "stampaggio-rotazionale",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "38",
+    "testo": "anche poliammide (PA), polipropilene (PP), PVC ed EVA.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«soprattutto polietilene; anche … polipropilene»"
+   }
+  },
+  {
+   "id": "pp--ribaditura--thompson",
+   "materiale": "pp",
+   "processo": "ribaditura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "316–317",
+    "testo": "Pezzi stampati a iniezione in PP, PE, ABS o PMMA, uniti a metallo o ad altri materiali.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pp--saldatura-fascio--thompson",
+   "materiale": "pp",
+   "processo": "saldatura-fascio",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "solo con la variante laser",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "288–290",
+    "testo": "Il laser salda anche termoplastici come PP, PE, ABS, POM e PMMA, e tessuti.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pp--saldatura-ultrasuoni--thompson",
+   "materiale": "pp",
+   "processo": "saldatura-ultrasuoni",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "solo con sé stesso",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "304",
+    "testo": "semicristallini come PA, CA, POM, PET, PE e PP solo con se stessi.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pp--saldatura-vibrazione--thompson",
+   "materiale": "pp",
+   "processo": "saldatura-vibrazione",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "solo con sé stesso",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "300–301",
+    "testo": "utile per POM, PE, PA e PP, difficili da saldare a ultrasuoni o incollare.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«utile per POM, PE, PA e PP, difficili da saldare a ultrasuoni o incollare»"
+   }
+  },
+  {
+   "id": "pp--taglio-laser--thompson",
+   "materiale": "pp",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "248–249",
+    "testo": "plastiche come PP, PMMA, PC, PETG, PA, POM, PS e fibra di carbonio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pp--verniciatura-polvere--thompson",
+   "materiale": "pp",
+   "processo": "verniciatura-polvere",
+   "ruolo": "deposito",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "356, 358",
+    "testo": "Polveri termoindurenti (epossidiche, poliestere, acriliche e ibride) o termoplastiche (PE, PP, PA, PVC, fluoropolimeri).",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "il PP è una delle polveri termoplastiche di rivestimento"
+   }
+  },
+  {
+   "id": "pp--imbottitura--thompson",
+   "materiale": "pp",
+   "processo": "imbottitura",
+   "ruolo": "componente",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "338, 340",
+    "testo": "Rivestimenti per uso intenso: nylon, poliestere, similpelle in TPU, PVC, PP;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "rivestimento per uso intenso"
+   }
+  },
+  {
+   "id": "pc--termoformatura--thompson",
+   "materiale": "pc",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "31–33",
+    "testo": "i più comuni sono ABS, PET e PETG, PP, PC, HIPS e HDPE.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pc--saldatura-ultrasuoni--thompson",
+   "materiale": "pc",
+   "processo": "saldatura-ultrasuoni",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "con sé stesso; talvolta con altri termoplastici amorfi",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "304",
+    "testo": "Tutti i termoplastici: amorfi come ABS, PMMA, PC e PS con se stessi e talvolta fra loro;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pc--saldatura-vibrazione--thompson",
+   "materiale": "pc",
+   "processo": "saldatura-vibrazione",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "materiali uguali, oppure ABS, PMMA e PC fra loro",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "300–301",
+    "testo": "Solo materiali uguali, salvo ABS, PMMA e PC fra loro.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pc--taglio-laser--thompson",
+   "materiale": "pc",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "248–249",
+    "testo": "plastiche come PP, PMMA, PC, PETG, PA, POM, PS e fibra di carbonio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pc--imbottitura--thompson",
+   "materiale": "pc",
+   "processo": "imbottitura",
+   "ruolo": "componente",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "338, 340",
+    "testo": "per esterni: TPU e materiali rivestiti di PC.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "dubbia",
+    "data": "2026-12-09",
+    "nota": "la fonte cita «materiali rivestiti di PC» per esterni: ruolo incerto"
+   }
+  },
+  {
+   "id": "pmma--ribaditura--thompson",
+   "materiale": "pmma",
+   "processo": "ribaditura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "316–317",
+    "testo": "Pezzi stampati a iniezione in PP, PE, ABS o PMMA, uniti a metallo o ad altri materiali.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pmma--saldatura-fascio--thompson",
+   "materiale": "pmma",
+   "processo": "saldatura-fascio",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "solo con la variante laser",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "288–290",
+    "testo": "Il laser salda anche termoplastici come PP, PE, ABS, POM e PMMA, e tessuti.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pmma--saldatura-ultrasuoni--thompson",
+   "materiale": "pmma",
+   "processo": "saldatura-ultrasuoni",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "con sé stesso; talvolta con altri termoplastici amorfi",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "304",
+    "testo": "Tutti i termoplastici: amorfi come ABS, PMMA, PC e PS con se stessi e talvolta fra loro;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pmma--saldatura-vibrazione--thompson",
+   "materiale": "pmma",
+   "processo": "saldatura-vibrazione",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "materiali uguali, oppure ABS, PMMA e PC fra loro",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "300–301",
+    "testo": "Solo materiali uguali, salvo ABS, PMMA e PC fra loro.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pmma--taglio-laser--thompson",
+   "materiale": "pmma",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "248–249",
+    "testo": "plastiche come PP, PMMA, PC, PETG, PA, POM, PS e fibra di carbonio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--anodizzazione--thompson",
+   "materiale": "alluminio",
+   "processo": "anodizzazione",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "360, 362",
+    "testo": "Alluminio, magnesio e titanio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--battitura-lamiera--thompson",
+   "materiale": "alluminio",
+   "processo": "battitura-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "73–74",
+    "testo": "i più usati sono alluminio, magnesio e acciai di ogni tipo, anche inossidabili.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«i più usati sono alluminio, …»"
+   }
+  },
+  {
+   "id": "alluminio--brasatura--thompson",
+   "materiale": "alluminio",
+   "processo": "brasatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "312, 314",
+    "testo": "La maggior parte dei metalli (alluminio, rame, acciaio al carbonio, inox, nichel, titanio, compositi a matrice metallica) e molte ceramiche, che si metallizzano prima per favorire la bagnatura.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--curvatura-tubi--thompson",
+   "materiale": "alluminio",
+   "processo": "curvatura-tubi",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "102",
+    "testo": "Quasi tutti i metalli: acciaio, alluminio, rame, titanio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--elettroerosione--thompson",
+   "materiale": "alluminio",
+   "processo": "elettroerosione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "256",
+    "testo": "Molti metalli, indipendentemente dalla durezza: acciaio inox, acciaio per utensili, alluminio, titanio, ottone e rame.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--elettrolucidatura--thompson",
+   "materiale": "alluminio",
+   "processo": "elettrolucidatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "386",
+    "testo": "anche alluminio e rame.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«soprattutto gli acciai inox austenitici; anche alluminio e rame»"
+   }
+  },
+  {
+   "id": "alluminio--forgiatura--thompson",
+   "materiale": "alluminio",
+   "processo": "forgiatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "116",
+    "testo": "Quasi tutti i ferrosi (acciai al carbonio, legati, inossidabili) e non ferrosi come titanio, rame, alluminio e ottone.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--fresatura-fotochimica--thompson",
+   "materiale": "alluminio",
+   "processo": "fresatura-fotochimica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "246",
+    "testo": "La maggior parte dei metalli: acciaio inox e dolce, alluminio (il più facile), rame, ottone, nichel, stagno, argento;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "la fonte lo dice «il più facile»"
+   }
+  },
+  {
+   "id": "alluminio--fusione-centrifuga--thompson",
+   "materiale": "alluminio",
+   "processo": "fusione-centrifuga",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "con stampi metallici",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "144–146",
+    "testo": "Stampi metallici: acciaio, alluminio, vetro, polveri e compositi a matrice metallica.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "dubbia",
+    "data": "2026-12-09",
+    "nota": "non è chiaro se l’alluminio sia il materiale colato o quello dello stampo"
+   }
+  },
+  {
+   "id": "alluminio--fusione-sabbia--thompson",
+   "materiale": "alluminio",
+   "processo": "fusione-sabbia",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "122",
+    "testo": "Ferrosi e leghe non ferrose: ghisa, acciaio, leghe di rame (ottone, bronzo), leghe di alluminio, sempre più magnesio.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«leghe di alluminio»"
+   }
+  },
+  {
+   "id": "alluminio--imbutitura-profonda--thompson",
+   "materiale": "alluminio",
+   "processo": "imbutitura-profonda",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "89",
+    "testo": "Acciai, zinco, rame e leghe di alluminio: servono malleabilità e resistenza all'assottigliamento.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«leghe di alluminio»"
+   }
+  },
+  {
+   "id": "alluminio--incisione-fotochimica--thompson",
+   "materiale": "alluminio",
+   "processo": "incisione-fotochimica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "394",
+    "testo": "La maggior parte dei metalli: inox, acciaio dolce, alluminio (il più rapido), rame, ottone, nichel, stagno, argento;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "la fonte lo dice «il più rapido»"
+   }
+  },
+  {
+   "id": "alluminio--laminazione-compositi--thompson",
+   "materiale": "alluminio",
+   "processo": "laminazione-compositi",
+   "ruolo": "componente",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "207–209",
+    "testo": "anime in nido d'ape Nomex®, schiuma o nido d'ape di alluminio.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "anima a nido d’ape di alluminio"
+   }
+  },
+  {
+   "id": "alluminio--metallizzazione-sottovuoto--thompson",
+   "materiale": "alluminio",
+   "processo": "metallizzazione-sottovuoto",
+   "ruolo": "deposito",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "374",
+    "testo": "Il metallo è soprattutto alluminio, ma anche argento e rame.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«il metallo è soprattutto alluminio»"
+   }
+  },
+  {
+   "id": "alluminio--microfusione--thompson",
+   "materiale": "alluminio",
+   "processo": "microfusione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "132",
+    "testo": "Quasi tutte le leghe ferrose e non ferrose: acciai al carbonio, basso legati e inossidabili, alluminio, titanio, zinco, leghe di rame, metalli preziosi, nichel, cobalto, superleghe.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--piegatura-pressa--thompson",
+   "materiale": "alluminio",
+   "processo": "piegatura-pressa",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "150",
+    "testo": "Quasi tutti i metalli: acciaio, alluminio, rame, titanio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--pressofusione--thompson",
+   "materiale": "alluminio",
+   "processo": "pressofusione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "126",
+    "testo": "Solo metalli non ferrosi: alluminio, magnesio, zinco, rame, piombo, stagno.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--punzonatura-tranciatura--thompson",
+   "materiale": "alluminio",
+   "processo": "punzonatura-tranciatura",
+   "ruolo": "pezzo",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "262",
+    "testo": "Quasi tutti i metalli, soprattutto acciaio al carbonio, inox, alluminio e leghe di rame.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«soprattutto acciaio al carbonio, inox, alluminio e leghe di rame»"
+   }
+  },
+  {
+   "id": "alluminio--rastremazione--thompson",
+   "materiale": "alluminio",
+   "processo": "rastremazione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "106",
+    "testo": "Quasi tutti i metalli: acciaio, alluminio, rame, ottone, titanio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--rettifica-levigatura--thompson",
+   "materiale": "alluminio",
+   "processo": "rettifica-levigatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "376, 380",
+    "testo": "l'inox, molto duro, si lucida a specchio, l'alluminio meno.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«l’inox … si lucida a specchio, l’alluminio meno»"
+   }
+  },
+  {
+   "id": "alluminio--saldatura-arco--thompson",
+   "materiale": "alluminio",
+   "processo": "saldatura-arco",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "con la variante MIG",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "285–286",
+    "testo": "il TIG è il processo principale per il titanio, il MIG si usa per acciai, alluminio e magnesio.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--saldatura-attrito--thompson",
+   "materiale": "alluminio",
+   "processo": "saldatura-attrito",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "296–297",
+    "testo": "La maggior parte dei metalli ferrosi e non ferrosi: acciaio a basso carbonio, inox, leghe di alluminio, rame, piombo, titanio, magnesio, zinco e compositi a matrice metallica;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«leghe di alluminio»"
+   }
+  },
+  {
+   "id": "alluminio--saldatura-fascio--thompson",
+   "materiale": "alluminio",
+   "processo": "saldatura-fascio",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "leghe delle serie 5000 e 6000",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "288–290",
+    "testo": "Metalli ferrosi e non ferrosi, soprattutto acciai, rame, alluminio (serie 5000 e 6000), magnesio e titanio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--saldatura-resistenza--thompson",
+   "materiale": "alluminio",
+   "processo": "saldatura-resistenza",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "310–311",
+    "testo": "La maggior parte dei metalli: acciai al carbonio, inox, nichel, alluminio, titanio e leghe di rame;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--stampaggio-lamiera--thompson",
+   "materiale": "alluminio",
+   "processo": "stampaggio-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "83",
+    "testo": "Quasi tutte le lamiere: acciaio al carbonio e inossidabile, alluminio, magnesio, titanio, rame, ottone, zinco.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--superformatura--thompson",
+   "materiale": "alluminio",
+   "processo": "superformatura",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "leghe superplastiche (5083, 2004, 7475); con il diaframma anche 2014, 2024, 2219, 6061",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "92–94",
+    "testo": "Leghe superplastiche di alluminio (le più comuni 5083, 2004, 7475), di magnesio e di titanio.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--taglio-getto-acqua--thompson",
+   "materiale": "alluminio",
+   "processo": "taglio-getto-acqua",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "272, 274",
+    "testo": "titanio, alluminio, rame e ottone;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--taglio-laser--thompson",
+   "materiale": "alluminio",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "248–249",
+    "testo": "metalli, con gli acciai più facili di alluminio e rame.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«con gli acciai più facili di alluminio e rame»"
+   }
+  },
+  {
+   "id": "alluminio--tornitura-lastra--thompson",
+   "materiale": "alluminio",
+   "processo": "tornitura-lastra",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "80",
+    "testo": "Acciaio dolce e inossidabile, ottone, rame, alluminio, titanio.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--verniciatura-polvere--thompson",
+   "materiale": "alluminio",
+   "processo": "verniciatura-polvere",
+   "ruolo": "substrato",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "356, 358",
+    "testo": "Soprattutto alluminio e acciaio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«soprattutto alluminio e acciaio»"
+   }
+  },
+  {
+   "id": "alluminio--avvolgimento-filamenti--thompson",
+   "materiale": "alluminio",
+   "processo": "avvolgimento-filamenti",
+   "ruolo": "componente",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "222, 224",
+    "testo": "Liner in alluminio o titanio di alta qualità.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "dubbia",
+    "data": "2026-12-09",
+    "nota": "liner interno del serbatoio: parte del prodotto o supporto?"
+   }
+  },
+  {
+   "id": "acciaio-inox--battitura-lamiera--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "battitura-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "73–74",
+    "testo": "i più usati sono alluminio, magnesio e acciai di ogni tipo, anche inossidabili.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«i più usati sono … acciai di ogni tipo, anche inossidabili»"
+   }
+  },
+  {
+   "id": "acciaio-inox--brasatura--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "brasatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "312, 314",
+    "testo": "La maggior parte dei metalli (alluminio, rame, acciaio al carbonio, inox, nichel, titanio, compositi a matrice metallica) e molte ceramiche, che si metallizzano prima per favorire la bagnatura.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--elettroerosione--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "elettroerosione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "256",
+    "testo": "Molti metalli, indipendentemente dalla durezza: acciaio inox, acciaio per utensili, alluminio, titanio, ottone e rame.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--elettrolucidatura--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "elettrolucidatura",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "acciai inox austenitici",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "386",
+    "testo": "La maggior parte dei metalli, soprattutto gli acciai inox austenitici;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«soprattutto gli acciai inox austenitici»"
+   }
+  },
+  {
+   "id": "acciaio-inox--forgiatura--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "forgiatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "116",
+    "testo": "Quasi tutti i ferrosi (acciai al carbonio, legati, inossidabili) e non ferrosi come titanio, rame, alluminio e ottone.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--fresatura-fotochimica--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "fresatura-fotochimica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "246",
+    "testo": "La maggior parte dei metalli: acciaio inox e dolce, alluminio (il più facile), rame, ottone, nichel, stagno, argento;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "la fonte lo dice «il più lento»"
+   }
+  },
+  {
+   "id": "acciaio-inox--incisione-cnc--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "incisione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "396–398",
+    "testo": "Quasi tutti: plastica, schiume, legno, metallo (anche inox e titanio), pietra, vetro, ceramica, compositi.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--incisione-fotochimica--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "incisione-fotochimica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "394",
+    "testo": "La maggior parte dei metalli: inox, acciaio dolce, alluminio (il più rapido), rame, ottone, nichel, stagno, argento;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--microfusione--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "microfusione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "132",
+    "testo": "Quasi tutte le leghe ferrose e non ferrose: acciai al carbonio, basso legati e inossidabili, alluminio, titanio, zinco, leghe di rame, metalli preziosi, nichel, cobalto, superleghe.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--mim--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "mim",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "136, 138",
+    "testo": "Ferrosi: acciai basso legati, da utensili e inossidabili, leghe magnetiche, bronzo;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--profilatura-rulli--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "profilatura-rulli",
+   "ruolo": "pezzo",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "112",
+    "testo": "soprattutto quelli difficili da estrudere: acciaio inossidabile, al carbonio e zincato.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«soprattutto quelli difficili da estrudere: acciaio inossidabile, …»"
+   }
+  },
+  {
+   "id": "acciaio-inox--punzonatura-tranciatura--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "punzonatura-tranciatura",
+   "ruolo": "pezzo",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "262",
+    "testo": "Quasi tutti i metalli, soprattutto acciaio al carbonio, inox, alluminio e leghe di rame.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--rettifica-levigatura--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "rettifica-levigatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "376, 380",
+    "testo": "l'inox, molto duro, si lucida a specchio, l'alluminio meno.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«l’inox, molto duro, si lucida a specchio»"
+   }
+  },
+  {
+   "id": "acciaio-inox--saldatura-attrito--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "saldatura-attrito",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "296–297",
+    "testo": "La maggior parte dei metalli ferrosi e non ferrosi: acciaio a basso carbonio, inox, leghe di alluminio, rame, piombo, titanio, magnesio, zinco e compositi a matrice metallica;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--saldatura-resistenza--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "saldatura-resistenza",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "310–311",
+    "testo": "La maggior parte dei metalli: acciai al carbonio, inox, nichel, alluminio, titanio e leghe di rame;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--stampaggio-lamiera--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "stampaggio-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "83",
+    "testo": "Quasi tutte le lamiere: acciaio al carbonio e inossidabile, alluminio, magnesio, titanio, rame, ottone, zinco.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--taglio-getto-acqua--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "taglio-getto-acqua",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "272, 274",
+    "testo": "Quasi tutti: acciaio dolce, inox e per utensili;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--tornitura-lastra--thompson",
+   "materiale": "acciaio-inox",
+   "processo": "tornitura-lastra",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "80",
+    "testo": "Acciaio dolce e inossidabile, ottone, rame, alluminio, titanio.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "faggio--curvatura-vapore--thompson",
+   "materiale": "faggio",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "199–200",
+    "testo": "Latifoglie più che conifere: faggio e frassino per l'arredo, quercia per l'edilizia, olmo, frassino e salice per le barche, acero per gli strumenti;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«faggio e frassino per l’arredo»"
+   }
+  },
+  {
+   "id": "faggio--giunzioni-legno--thompson",
+   "materiale": "faggio",
+   "processo": "giunzioni-legno",
+   "ruolo": "pezzo",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "326, 330",
+    "testo": "Soprattutto legni massicci: rovere, frassino, faggio, pino, acero, noce e betulla;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«soprattutto legni massicci: …, faggio, …»"
+   }
+  },
+  {
+   "id": "vetro-sodocalcico--soffiatura-vetro--thompson",
+   "materiale": "vetro-sodocalcico",
+   "processo": "soffiatura-vetro",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "152, 156, 158",
+    "testo": "Vetro sodico-calcico per la grande serie (circa 70% sabbia silicea), vetro al piombo per cristalleria e oggetti decorativi, borosilicato per laboratorio, cottura e illuminazione.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«per la grande serie»"
+   }
+  },
+  {
+   "id": "vetro-sodocalcico--lavorazione-lume--thompson",
+   "materiale": "vetro-sodocalcico",
+   "processo": "lavorazione-lume",
+   "ruolo": "pezzo",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "164",
+    "testo": "soprattutto borosilicato ('vetro duro', resistente agli agenti chimici) e vetro sodico-calcico ('vetro tenero', più economico ma non riparabile dopo la ricottura).",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«soprattutto borosilicato … e vetro sodico-calcico»"
+   }
+  },
+  {
+   "id": "porcellana--colaggio-ceramico--thompson",
+   "materiale": "porcellana",
+   "processo": "colaggio-ceramico",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "172",
+    "testo": "Terracotta, creamware e terraglie (porose, vanno smaltate), gres e porcellana (migliori proprietà meccaniche, ma fragili).",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "porcellana--tornitura-argilla--thompson",
+   "materiale": "porcellana",
+   "processo": "tornitura-argilla",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "168",
+    "testo": "Terracotta (la più facile e diffusa, porosa: va smaltata), gres e porcellana (la più difficile).",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "la fonte la dice «la più difficile»"
+   }
+  },
+  {
+   "id": "porcellana--pressatura-ceramica--thompson",
+   "materiale": "porcellana",
+   "processo": "pressatura-ceramica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "176",
+    "testo": "Terraglia, gres e porcellana.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "porcellana--fresatura-fotochimica--thompson",
+   "materiale": "porcellana",
+   "processo": "fresatura-fotochimica",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "con resist e acidi diversi da quelli per i metalli",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "246",
+    "testo": "Con resist e acidi diversi anche vetro, specchio, porcellana e ceramica.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "porcellana--incisione-fotochimica--thompson",
+   "materiale": "porcellana",
+   "processo": "incisione-fotochimica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "394",
+    "testo": "anche vetro, specchio, porcellana e ceramica.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--anodizzazione--thompson",
+   "materiale": "titanio",
+   "processo": "anodizzazione",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "360, 362",
+    "testo": "Alluminio, magnesio e titanio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--brasatura--thompson",
+   "materiale": "titanio",
+   "processo": "brasatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "312, 314",
+    "testo": "La maggior parte dei metalli (alluminio, rame, acciaio al carbonio, inox, nichel, titanio, compositi a matrice metallica) e molte ceramiche, che si metallizzano prima per favorire la bagnatura.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--curvatura-tubi--thompson",
+   "materiale": "titanio",
+   "processo": "curvatura-tubi",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "102",
+    "testo": "Quasi tutti i metalli: acciaio, alluminio, rame, titanio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--elettroerosione--thompson",
+   "materiale": "titanio",
+   "processo": "elettroerosione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "256",
+    "testo": "Molti metalli, indipendentemente dalla durezza: acciaio inox, acciaio per utensili, alluminio, titanio, ottone e rame.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--forgiatura--thompson",
+   "materiale": "titanio",
+   "processo": "forgiatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "116",
+    "testo": "Quasi tutti i ferrosi (acciai al carbonio, legati, inossidabili) e non ferrosi come titanio, rame, alluminio e ottone.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--incisione-cnc--thompson",
+   "materiale": "titanio",
+   "processo": "incisione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "396–398",
+    "testo": "Quasi tutti: plastica, schiume, legno, metallo (anche inox e titanio), pietra, vetro, ceramica, compositi.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--microfusione--thompson",
+   "materiale": "titanio",
+   "processo": "microfusione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "132",
+    "testo": "Quasi tutte le leghe ferrose e non ferrose: acciai al carbonio, basso legati e inossidabili, alluminio, titanio, zinco, leghe di rame, metalli preziosi, nichel, cobalto, superleghe.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--piegatura-pressa--thompson",
+   "materiale": "titanio",
+   "processo": "piegatura-pressa",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "150",
+    "testo": "Quasi tutti i metalli: acciaio, alluminio, rame, titanio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--rastremazione--thompson",
+   "materiale": "titanio",
+   "processo": "rastremazione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "106",
+    "testo": "Quasi tutti i metalli: acciaio, alluminio, rame, ottone, titanio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--saldatura-arco--thompson",
+   "materiale": "titanio",
+   "processo": "saldatura-arco",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "con la variante TIG, che per il titanio è il processo principale",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "285–286",
+    "testo": "il TIG è il processo principale per il titanio, il MIG si usa per acciai, alluminio e magnesio.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--saldatura-attrito--thompson",
+   "materiale": "titanio",
+   "processo": "saldatura-attrito",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "296–297",
+    "testo": "La maggior parte dei metalli ferrosi e non ferrosi: acciaio a basso carbonio, inox, leghe di alluminio, rame, piombo, titanio, magnesio, zinco e compositi a matrice metallica;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--saldatura-fascio--thompson",
+   "materiale": "titanio",
+   "processo": "saldatura-fascio",
+   "ruolo": "pezzo",
+   "qualifica": "prevalente",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "288–290",
+    "testo": "Metalli ferrosi e non ferrosi, soprattutto acciai, rame, alluminio (serie 5000 e 6000), magnesio e titanio;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09",
+    "nota": "«soprattutto acciai, rame, alluminio …, magnesio e titanio»"
+   }
+  },
+  {
+   "id": "titanio--saldatura-resistenza--thompson",
+   "materiale": "titanio",
+   "processo": "saldatura-resistenza",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "310–311",
+    "testo": "La maggior parte dei metalli: acciai al carbonio, inox, nichel, alluminio, titanio e leghe di rame;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--stampaggio-lamiera--thompson",
+   "materiale": "titanio",
+   "processo": "stampaggio-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "83",
+    "testo": "Quasi tutte le lamiere: acciaio al carbonio e inossidabile, alluminio, magnesio, titanio, rame, ottone, zinco.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--superformatura--thompson",
+   "materiale": "titanio",
+   "processo": "superformatura",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "leghe superplastiche",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "92–94",
+    "testo": "Leghe superplastiche di alluminio (le più comuni 5083, 2004, 7475), di magnesio e di titanio.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--taglio-getto-acqua--thompson",
+   "materiale": "titanio",
+   "processo": "taglio-getto-acqua",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "272, 274",
+    "testo": "titanio, alluminio, rame e ottone;",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--tornitura-lastra--thompson",
+   "materiale": "titanio",
+   "processo": "tornitura-lastra",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "80",
+    "testo": "Acciaio dolce e inossidabile, ottone, rame, alluminio, titanio.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "titanio--avvolgimento-filamenti--thompson",
+   "materiale": "titanio",
+   "processo": "avvolgimento-filamenti",
+   "ruolo": "componente",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "222, 224",
+    "testo": "Liner in alluminio o titanio di alta qualità.",
+    "campo": "caratteristiche.materiali"
+   },
+   "verifica": {
+    "stato": "dubbia",
+    "data": "2026-12-09",
+    "nota": "liner interno del serbatoio: parte del prodotto o supporto?"
+   }
+  }
+ ],
+ "esclusioni": [
+  {
+   "materiale": "alluminio",
+   "processo": "mim",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "136, 138",
+    "testo": "Alluminio e zinco no."
+   },
+   "nota": "«Alluminio e zinco no»"
+  }
+ ],
+ "menzioniNonRelazioni": [
+  {
+   "materiale": "abs",
+   "processo": "colata-sottovuoto",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "40–42",
+    "testo": "Centinaia di gradi di PUR che imitano PP, ABS, PA e TPE, dal trasparente a tutti i colori, da morbido (Shore A 25–90) a rigido (Shore D)."
+   },
+   "motivo": "materiale imitato: le resine PUR «imitano» l’ABS"
+  },
+  {
+   "materiale": "abs",
+   "processo": "prototipazione-rapida",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "234–235",
+    "testo": "SLA: resine epossidiche che imitano ABS, PP/PE e PBT/ABS trasparente, alcune fino a 200 °C."
+   },
+   "motivo": "materiale imitato: le resine SLA «imitano» l’ABS"
+  },
+  {
+   "materiale": "pp",
+   "processo": "colata-sottovuoto",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "40–42",
+    "testo": "Centinaia di gradi di PUR che imitano PP, ABS, PA e TPE, dal trasparente a tutti i colori, da morbido (Shore A 25–90) a rigido (Shore D)."
+   },
+   "motivo": "materiale imitato"
+  },
+  {
+   "materiale": "pp",
+   "processo": "prototipazione-rapida",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "234–235",
+    "testo": "SLA: resine epossidiche che imitano ABS, PP/PE e PBT/ABS trasparente, alcune fino a 200 °C."
+   },
+   "motivo": "materiale imitato"
+  },
+  {
+   "materiale": "pp",
+   "processo": "dmc-smc",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "218, 220",
+    "testo": "Alternativa termoplastica: GMT in polipropilene."
+   },
+   "motivo": "il GMT in PP è citato come alternativa termoplastica, non come materiale del processo"
+  },
+  {
+   "materiale": "acciaio-inox",
+   "processo": "anodizzazione",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "360, 362",
+    "testo": "l'inox si colora con un processo chimico simile."
+   },
+   "motivo": "la fonte dice che l’inox si colora con un processo chimico simile, non con l’anodizzazione"
+  },
+  {
+   "materiale": "acciaio-inox",
+   "processo": "strutture-telaio-legno",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "344–346",
+    "testo": "Ferramenta in acciaio al carbonio zincato, o inox all'esterno."
+   },
+   "motivo": "ferramenta accessoria, non materiale della struttura"
+  },
+  {
+   "materiale": "alluminio",
+   "processo": "tornitura-lastra",
+   "fonte": {
+    "libro": "thompson",
+    "pagina": "80",
+    "testo": "Acciaio dolce e inossidabile, ottone, rame, alluminio, titanio."
+   },
+   "motivo": "menzione come materiale dei mandrini (attrezzatura); la relazione resta per la menzione come materiale del pezzo"
+  }
+ ]
+}

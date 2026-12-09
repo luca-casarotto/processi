@@ -1,0 +1,1013 @@
+{
+ "sito": "materiali",
+ "voci": [
+  {
+   "slug": "cedro-rosso",
+   "nome": "Cedro rosso",
+   "sigla": "",
+   "nomeOriginale": "Red Cedar (Juniperus spp.)",
+   "sottocategoria": "softwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/cedro-rosso.html"
+  },
+  {
+   "slug": "pino",
+   "nome": "Pino silvestre",
+   "sigla": "",
+   "nomeOriginale": "Pine (Pinus sylvestris)",
+   "sottocategoria": "softwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/pino.html"
+  },
+  {
+   "slug": "douglas",
+   "nome": "Douglasia",
+   "sigla": "",
+   "nomeOriginale": "Douglas Fir (Pseudotsuga menziesii)",
+   "sottocategoria": "softwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/douglas.html"
+  },
+  {
+   "slug": "pioppo",
+   "nome": "Pioppo",
+   "sigla": "",
+   "nomeOriginale": "Poplar (Populus spp.)",
+   "sottocategoria": "softwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/pioppo.html"
+  },
+  {
+   "slug": "tasso",
+   "nome": "Tasso",
+   "sigla": "",
+   "nomeOriginale": "Yew (Taxus baccata)",
+   "sottocategoria": "softwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/tasso.html"
+  },
+  {
+   "slug": "tiglio",
+   "nome": "Tiglio",
+   "sigla": "",
+   "nomeOriginale": "European Lime (Tilia x europaea)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/tiglio.html"
+  },
+  {
+   "slug": "quercia",
+   "nome": "Quercia",
+   "sigla": "",
+   "nomeOriginale": "Oak (Quercus)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/quercia.html"
+  },
+  {
+   "slug": "faggio",
+   "nome": "Faggio",
+   "sigla": "",
+   "nomeOriginale": "European Beech (Fagus sylvatica)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/faggio.html"
+  },
+  {
+   "slug": "acero",
+   "nome": "Acero duro",
+   "sigla": "",
+   "nomeOriginale": "Rock Maple (Acer saccharum)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/acero.html"
+  },
+  {
+   "slug": "teak",
+   "nome": "Teak",
+   "sigla": "",
+   "nomeOriginale": "Teak (Tectona grandis)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/teak.html"
+  },
+  {
+   "slug": "noce",
+   "nome": "Noce",
+   "sigla": "",
+   "nomeOriginale": "European Walnut (Juglans regia)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/noce.html"
+  },
+  {
+   "slug": "betulla",
+   "nome": "Betulla",
+   "sigla": "",
+   "nomeOriginale": "European Birch (Betula pendula)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/betulla.html"
+  },
+  {
+   "slug": "frassino",
+   "nome": "Frassino",
+   "sigla": "",
+   "nomeOriginale": "European Ash (Fraxinus excelsior)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/frassino.html"
+  },
+  {
+   "slug": "pioppo-tremolo",
+   "nome": "Pioppo tremolo",
+   "sigla": "",
+   "nomeOriginale": "Aspen (Populus tremuloides)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/pioppo-tremolo.html"
+  },
+  {
+   "slug": "salice",
+   "nome": "Salice",
+   "sigla": "",
+   "nomeOriginale": "Willow (Salix spp.)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/salice.html"
+  },
+  {
+   "slug": "bosso",
+   "nome": "Bosso",
+   "sigla": "",
+   "nomeOriginale": "Boxwood (Buxus sempervirens)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/bosso.html"
+  },
+  {
+   "slug": "balsa",
+   "nome": "Balsa",
+   "sigla": "",
+   "nomeOriginale": "Balsa (Ochroma pyramidale)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/balsa.html"
+  },
+  {
+   "slug": "hickory",
+   "nome": "Hickory",
+   "sigla": "",
+   "nomeOriginale": "Hickory (Carya spp)",
+   "sottocategoria": "hardwood",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/hickory.html"
+  },
+  {
+   "slug": "fibra-cocco",
+   "nome": "Fibra di cocco",
+   "sigla": "",
+   "nomeOriginale": "Coconut Fibres (Cocos nucifera)",
+   "sottocategoria": "fibre",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/fibra-cocco.html"
+  },
+  {
+   "slug": "corteccia",
+   "nome": "Corteccia",
+   "sigla": "",
+   "nomeOriginale": "Tree Bark",
+   "sottocategoria": "fibre",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/corteccia.html"
+  },
+  {
+   "slug": "crine",
+   "nome": "Crine",
+   "sigla": "",
+   "nomeOriginale": "Horsehair",
+   "sottocategoria": "fibre",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/crine.html"
+  },
+  {
+   "slug": "cellulosa",
+   "nome": "Cellulosa",
+   "sigla": "",
+   "nomeOriginale": "Cellulose",
+   "sottocategoria": "fibre",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/cellulosa.html"
+  },
+  {
+   "slug": "seta",
+   "nome": "Seta",
+   "sigla": "",
+   "nomeOriginale": "Silk (from silk worms)",
+   "sottocategoria": "fibre",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/seta.html"
+  },
+  {
+   "slug": "cellulosa-batterica",
+   "nome": "Cellulosa batterica",
+   "sigla": "",
+   "nomeOriginale": "Bacterial Cellulose",
+   "sottocategoria": "fibre",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/cellulosa-batterica.html"
+  },
+  {
+   "slug": "cuoio",
+   "nome": "Cuoio bovino",
+   "sigla": "",
+   "nomeOriginale": "Bovine Leather",
+   "sottocategoria": "animal",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/cuoio.html"
+  },
+  {
+   "slug": "pelle-pesce",
+   "nome": "Pelle di pesce",
+   "sigla": "",
+   "nomeOriginale": "Fish Leather",
+   "sottocategoria": "animal",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/pelle-pesce.html"
+  },
+  {
+   "slug": "squame",
+   "nome": "Squame di pesce",
+   "sigla": "",
+   "nomeOriginale": "Fish Scales",
+   "sottocategoria": "animal",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/squame.html"
+  },
+  {
+   "slug": "alghe",
+   "nome": "Alghe",
+   "sigla": "",
+   "nomeOriginale": "Algae",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/alghe.html"
+  },
+  {
+   "slug": "proteine",
+   "nome": "Plastica da proteine",
+   "sigla": "",
+   "nomeOriginale": "Protein",
+   "sottocategoria": "animal",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/proteine.html"
+  },
+  {
+   "slug": "sughero",
+   "nome": "Sughero",
+   "sigla": "",
+   "nomeOriginale": "Cork",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/sughero.html"
+  },
+  {
+   "slug": "bambu",
+   "nome": "Bambù",
+   "sigla": "",
+   "nomeOriginale": "Bamboo (Bambusoideae)",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/bambu.html"
+  },
+  {
+   "slug": "rattan",
+   "nome": "Rattan",
+   "sigla": "",
+   "nomeOriginale": "Rattan (Calamus rotang)",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/rattan.html"
+  },
+  {
+   "slug": "canapa",
+   "nome": "Canapa",
+   "sigla": "",
+   "nomeOriginale": "Hemp",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/canapa.html"
+  },
+  {
+   "slug": "paglia",
+   "nome": "Paglia di grano",
+   "sigla": "",
+   "nomeOriginale": "Wheat Straw",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/paglia.html"
+  },
+  {
+   "slug": "fibre-carota",
+   "nome": "Fibre di carota",
+   "sigla": "",
+   "nomeOriginale": "Carrot Fibres",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/fibre-carota.html"
+  },
+  {
+   "slug": "micelio",
+   "nome": "Micelio",
+   "sigla": "",
+   "nomeOriginale": "Mycelium",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/micelio.html"
+  },
+  {
+   "slug": "canna-zucchero",
+   "nome": "Canna da zucchero",
+   "sigla": "",
+   "nomeOriginale": "Sugarcane",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/canna-zucchero.html"
+  },
+  {
+   "slug": "buccia-arancia",
+   "nome": "Buccia d’arancia",
+   "sigla": "",
+   "nomeOriginale": "Orange Peel",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/buccia-arancia.html"
+  },
+  {
+   "slug": "pla",
+   "nome": "Acido polilattico",
+   "sigla": "PLA",
+   "nomeOriginale": "PLA (Polylactic Acid)",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/pla.html"
+  },
+  {
+   "slug": "olio-ricino",
+   "nome": "Olio di ricino",
+   "sigla": "",
+   "nomeOriginale": "Castor Oil",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/olio-ricino.html"
+  },
+  {
+   "slug": "lattice",
+   "nome": "Lattice",
+   "sigla": "",
+   "nomeOriginale": "Latex",
+   "sottocategoria": "plant",
+   "sezione": "grown",
+   "url": "https://luca-casarotto.github.io/materiali/lattice.html"
+  },
+  {
+   "slug": "abs",
+   "nome": "Acrilonitrile-butadiene-stirene",
+   "sigla": "ABS",
+   "nomeOriginale": "ABS (Acrylonitrile Butadiene Styrene)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/abs.html"
+  },
+  {
+   "slug": "asa",
+   "nome": "Acrilonitrile-stirene-acrilato",
+   "sigla": "ASA",
+   "nomeOriginale": "ASA (Acrylonitrile Styrene Acrylate)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/asa.html"
+  },
+  {
+   "slug": "acetato-cellulosa",
+   "nome": "Acetato di cellulosa",
+   "sigla": "CA",
+   "nomeOriginale": "CA (Cellulose Acetate)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/acetato-cellulosa.html"
+  },
+  {
+   "slug": "eva",
+   "nome": "Etilene-vinilacetato",
+   "sigla": "EVA",
+   "nomeOriginale": "EVA (Ethylene Vinyl Acetate)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/eva.html"
+  },
+  {
+   "slug": "ionomeri",
+   "nome": "Resine ionomeriche",
+   "sigla": "",
+   "nomeOriginale": "Ionomer Resins",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/ionomeri.html"
+  },
+  {
+   "slug": "lcp",
+   "nome": "Polimeri a cristalli liquidi",
+   "sigla": "LCP",
+   "nomeOriginale": "Liquid Crystal Polymers (aka Liquid Crystals)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/lcp.html"
+  },
+  {
+   "slug": "melammina",
+   "nome": "Melammina-formaldeide",
+   "sigla": "",
+   "nomeOriginale": "Melamine Formaldehyde (aka Melamine)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/melammina.html"
+  },
+  {
+   "slug": "pa",
+   "nome": "Poliammide",
+   "sigla": "PA",
+   "nomeOriginale": "PA (Polyamide)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pa.html"
+  },
+  {
+   "slug": "pbt",
+   "nome": "Polibutilentereftalato",
+   "sigla": "PBT",
+   "nomeOriginale": "PBT (Polybutylene Terephthalate)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pbt.html"
+  },
+  {
+   "slug": "pc",
+   "nome": "Policarbonato",
+   "sigla": "PC",
+   "nomeOriginale": "PC (Polycarbonate)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pc.html"
+  },
+  {
+   "slug": "peek",
+   "nome": "Polietereterchetone",
+   "sigla": "PEEK",
+   "nomeOriginale": "PEEK (Polyetheretherketone)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/peek.html"
+  },
+  {
+   "slug": "fenolica",
+   "nome": "Resina fenolica",
+   "sigla": "PF",
+   "nomeOriginale": "PF (Phenol-formaldehyde, aka Phenolic)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/fenolica.html"
+  },
+  {
+   "slug": "pcl",
+   "nome": "Policaprolattone",
+   "sigla": "PCL",
+   "nomeOriginale": "PCL (Polycaprolactones)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pcl.html"
+  },
+  {
+   "slug": "pom",
+   "nome": "Poliossimetilene",
+   "sigla": "POM",
+   "nomeOriginale": "POM (Polyoxymethylene)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pom.html"
+  },
+  {
+   "slug": "ppsu",
+   "nome": "Polifenilsolfone",
+   "sigla": "PPSU",
+   "nomeOriginale": "PPSU (Polyphenylsulphone)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/ppsu.html"
+  },
+  {
+   "slug": "ps",
+   "nome": "Polistirene",
+   "sigla": "PS",
+   "nomeOriginale": "PS (Polystyrene)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/ps.html"
+  },
+  {
+   "slug": "ptfe",
+   "nome": "Politetrafluoroetilene",
+   "sigla": "PTFE",
+   "nomeOriginale": "PTFE (Polytetrafluoroethyl, aka Fluoroplastics)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/ptfe.html"
+  },
+  {
+   "slug": "silicone",
+   "nome": "Silicone",
+   "sigla": "",
+   "nomeOriginale": "Silicone",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/silicone.html"
+  },
+  {
+   "slug": "smma",
+   "nome": "Stirene-metilmetacrilato",
+   "sigla": "SMMA",
+   "nomeOriginale": "SMMA (Styrene Methyl Methacrylate)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/smma.html"
+  },
+  {
+   "slug": "tpe",
+   "nome": "Elastomeri termoplastici",
+   "sigla": "TPE",
+   "nomeOriginale": "TPE (Thermoplastic Elastomers)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/tpe.html"
+  },
+  {
+   "slug": "urea-formaldeide",
+   "nome": "Urea-formaldeide",
+   "sigla": "UF",
+   "nomeOriginale": "UF (Urea Formaldehyde)",
+   "sottocategoria": "engineering-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/urea-formaldeide.html"
+  },
+  {
+   "slug": "epp",
+   "nome": "Polipropilene espanso",
+   "sigla": "EPP",
+   "nomeOriginale": "EPP (Expanded Polypropylene Foam)",
+   "sottocategoria": "commodity-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/epp.html"
+  },
+  {
+   "slug": "eps",
+   "nome": "Polistirene espanso",
+   "sigla": "EPS",
+   "nomeOriginale": "EPS (Expanded Polystyrene)",
+   "sottocategoria": "commodity-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/eps.html"
+  },
+  {
+   "slug": "pe",
+   "nome": "Polietilene",
+   "sigla": "PE",
+   "nomeOriginale": "PE (Polyethylene)",
+   "sottocategoria": "commodity-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pe.html"
+  },
+  {
+   "slug": "pet",
+   "nome": "Polietilentereftalato",
+   "sigla": "PET",
+   "nomeOriginale": "PET (Polyethylene Terephthalate)",
+   "sottocategoria": "commodity-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pet.html"
+  },
+  {
+   "slug": "pmma",
+   "nome": "Polimetilmetacrilato",
+   "sigla": "PMMA",
+   "nomeOriginale": "PMMA (Polymethyl Methacrylate, aka acrylic)",
+   "sottocategoria": "commodity-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pmma.html"
+  },
+  {
+   "slug": "pp",
+   "nome": "Polipropilene",
+   "sigla": "PP",
+   "nomeOriginale": "PP (Polypropylene)",
+   "sottocategoria": "commodity-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pp.html"
+  },
+  {
+   "slug": "pur",
+   "nome": "Poliuretani",
+   "sigla": "PUR",
+   "nomeOriginale": "PUR (Polyurethanes, aka Urethanes, Polyurethane Rubber)",
+   "sottocategoria": "commodity-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pur.html"
+  },
+  {
+   "slug": "pva",
+   "nome": "Alcol polivinilico",
+   "sigla": "PVA",
+   "nomeOriginale": "PVA (Polyvinyl Alcohol)",
+   "sottocategoria": "commodity-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pva.html"
+  },
+  {
+   "slug": "pvc",
+   "nome": "Polivinilcloruro",
+   "sigla": "PVC",
+   "nomeOriginale": "PVC (Polyvinyl Chloride)",
+   "sottocategoria": "commodity-polymers",
+   "sezione": "oil-based",
+   "url": "https://luca-casarotto.github.io/materiali/pvc.html"
+  },
+  {
+   "slug": "oro",
+   "nome": "Oro",
+   "sigla": "Au",
+   "nomeOriginale": "Gold (Au)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/oro.html"
+  },
+  {
+   "slug": "argento",
+   "nome": "Argento",
+   "sigla": "Ag",
+   "nomeOriginale": "Silver (Ag)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/argento.html"
+  },
+  {
+   "slug": "platino",
+   "nome": "Platino",
+   "sigla": "Pt",
+   "nomeOriginale": "Platinum (Pt)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/platino.html"
+  },
+  {
+   "slug": "ottone-bronzo",
+   "nome": "Ottone e bronzo",
+   "sigla": "",
+   "nomeOriginale": "Brass & Bronze",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/ottone-bronzo.html"
+  },
+  {
+   "slug": "rame",
+   "nome": "Rame",
+   "sigla": "Cu",
+   "nomeOriginale": "Copper (Cu)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/rame.html"
+  },
+  {
+   "slug": "cromo",
+   "nome": "Cromo",
+   "sigla": "Cr",
+   "nomeOriginale": "Chromium (Cr)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/cromo.html"
+  },
+  {
+   "slug": "peltro",
+   "nome": "Peltro",
+   "sigla": "",
+   "nomeOriginale": "Pewter",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/peltro.html"
+  },
+  {
+   "slug": "alluminio",
+   "nome": "Alluminio",
+   "sigla": "Al",
+   "nomeOriginale": "Aluminium (Al)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/alluminio.html"
+  },
+  {
+   "slug": "magnesio",
+   "nome": "Leghe di magnesio",
+   "sigla": "Mg",
+   "nomeOriginale": "Magnesium Alloys (Mg)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/magnesio.html"
+  },
+  {
+   "slug": "tungsteno",
+   "nome": "Tungsteno",
+   "sigla": "W",
+   "nomeOriginale": "Tungsten (W, aka Wolfram)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/tungsteno.html"
+  },
+  {
+   "slug": "stagno",
+   "nome": "Stagno",
+   "sigla": "Sn",
+   "nomeOriginale": "Tin (Sn)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/stagno.html"
+  },
+  {
+   "slug": "titanio",
+   "nome": "Titanio",
+   "sigla": "Ti",
+   "nomeOriginale": "Titanium (Ti)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/titanio.html"
+  },
+  {
+   "slug": "neodimio",
+   "nome": "Neodimio",
+   "sigla": "Nd",
+   "nomeOriginale": "Neodymium (Nd)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/neodimio.html"
+  },
+  {
+   "slug": "nichel",
+   "nome": "Nichel",
+   "sigla": "Ni",
+   "nomeOriginale": "Nickel (Ni)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/nichel.html"
+  },
+  {
+   "slug": "zinco",
+   "nome": "Zinco",
+   "sigla": "Zn",
+   "nomeOriginale": "Zinc (Zn)",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/zinco.html"
+  },
+  {
+   "slug": "fibra-carbonio",
+   "nome": "Fibra di carbonio",
+   "sigla": "",
+   "nomeOriginale": "Carbon Fibre",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/fibra-carbonio.html"
+  },
+  {
+   "slug": "grafite",
+   "nome": "Grafite",
+   "sigla": "",
+   "nomeOriginale": "Graphite",
+   "sottocategoria": "metal-non-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/grafite.html"
+  },
+  {
+   "slug": "ferro",
+   "nome": "Ferro e ghisa",
+   "sigla": "Fe",
+   "nomeOriginale": "Iron (Fe)",
+   "sottocategoria": "metal-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/ferro.html"
+  },
+  {
+   "slug": "molibdeno",
+   "nome": "Molibdeno",
+   "sigla": "Mo",
+   "nomeOriginale": "Molybdenum (Mo)",
+   "sottocategoria": "metal-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/molibdeno.html"
+  },
+  {
+   "slug": "acciaio-inox",
+   "nome": "Acciaio inossidabile",
+   "sigla": "inox",
+   "nomeOriginale": "Stainless Steel",
+   "sottocategoria": "metal-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/acciaio-inox.html"
+  },
+  {
+   "slug": "acciaio",
+   "nome": "Acciaio",
+   "sigla": "",
+   "nomeOriginale": "Steel",
+   "sottocategoria": "metal-ferrous",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/acciaio.html"
+  },
+  {
+   "slug": "bone-china",
+   "nome": "Porcellana bone china",
+   "sigla": "",
+   "nomeOriginale": "Bone China",
+   "sottocategoria": "traditional-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/bone-china.html"
+  },
+  {
+   "slug": "porcellana",
+   "nome": "Porcellana",
+   "sigla": "",
+   "nomeOriginale": "Porcelain",
+   "sottocategoria": "traditional-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/porcellana.html"
+  },
+  {
+   "slug": "terraglia",
+   "nome": "Terraglia",
+   "sigla": "",
+   "nomeOriginale": "Earthenware",
+   "sottocategoria": "traditional-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/terraglia.html"
+  },
+  {
+   "slug": "gres",
+   "nome": "Gres",
+   "sigla": "",
+   "nomeOriginale": "Stoneware",
+   "sottocategoria": "traditional-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/gres.html"
+  },
+  {
+   "slug": "terracotta",
+   "nome": "Terracotta",
+   "sigla": "",
+   "nomeOriginale": "Terracotta",
+   "sottocategoria": "traditional-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/terracotta.html"
+  },
+  {
+   "slug": "cemento",
+   "nome": "Cemento",
+   "sigla": "",
+   "nomeOriginale": "Cement",
+   "sottocategoria": "traditional-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/cemento.html"
+  },
+  {
+   "slug": "granito",
+   "nome": "Granito",
+   "sigla": "",
+   "nomeOriginale": "Granite",
+   "sottocategoria": "traditional-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/granito.html"
+  },
+  {
+   "slug": "marmo",
+   "nome": "Marmo",
+   "sigla": "",
+   "nomeOriginale": "Marble",
+   "sottocategoria": "traditional-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/marmo.html"
+  },
+  {
+   "slug": "vetroceramica",
+   "nome": "Vetroceramica",
+   "sigla": "",
+   "nomeOriginale": "Glass Ceramics (aka Vitro Ceramics)",
+   "sottocategoria": "traditional-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/vetroceramica.html"
+  },
+  {
+   "slug": "allumina",
+   "nome": "Ossido di alluminio (allumina)",
+   "sigla": "Al₂O₃",
+   "nomeOriginale": "Aluminium Oxide (aka Alumina)",
+   "sottocategoria": "advanced-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/allumina.html"
+  },
+  {
+   "slug": "carburo-silicio",
+   "nome": "Carburo di silicio",
+   "sigla": "",
+   "nomeOriginale": "Silicon Carbide (aka Carborundum or Moissanite)",
+   "sottocategoria": "advanced-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/carburo-silicio.html"
+  },
+  {
+   "slug": "carburo-boro",
+   "nome": "Carburo di boro",
+   "sigla": "",
+   "nomeOriginale": "Boron Carbide",
+   "sottocategoria": "advanced-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/carburo-boro.html"
+  },
+  {
+   "slug": "silice",
+   "nome": "Biossido di silicio (silice)",
+   "sigla": "SiO₂",
+   "nomeOriginale": "Silicon Dioxide (aka Silica and Sand)",
+   "sottocategoria": "advanced-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/silice.html"
+  },
+  {
+   "slug": "nitruro-silicio",
+   "nome": "Nitruro di silicio",
+   "sigla": "",
+   "nomeOriginale": "Silicon Nitride",
+   "sottocategoria": "advanced-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/nitruro-silicio.html"
+  },
+  {
+   "slug": "zirconia",
+   "nome": "Ossido di zirconio (zirconia)",
+   "sigla": "",
+   "nomeOriginale": "Zirconium Oxide (aka Zirconia)",
+   "sottocategoria": "advanced-ceramics",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/zirconia.html"
+  },
+  {
+   "slug": "vetro-sodocalcico",
+   "nome": "Vetro sodico-calcico",
+   "sigla": "",
+   "nomeOriginale": "Soda-lime Glass",
+   "sottocategoria": "glass",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/vetro-sodocalcico.html"
+  },
+  {
+   "slug": "borosilicato",
+   "nome": "Vetro borosilicato",
+   "sigla": "",
+   "nomeOriginale": "Borosilicate (aka Pyrex®)",
+   "sottocategoria": "glass",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/borosilicato.html"
+  },
+  {
+   "slug": "vetro-piombo",
+   "nome": "Vetro al piombo",
+   "sigla": "",
+   "nomeOriginale": "Lead Glass (aka Crystal or Lead Crystal)",
+   "sottocategoria": "glass",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/vetro-piombo.html"
+  },
+  {
+   "slug": "alluminosilicato",
+   "nome": "Vetro alluminosilicato",
+   "sigla": "",
+   "nomeOriginale": "Aluminosilicate Glass",
+   "sottocategoria": "glass",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/alluminosilicato.html"
+  },
+  {
+   "slug": "quarzo-piezo",
+   "nome": "Quarzo piezoelettrico",
+   "sigla": "",
+   "nomeOriginale": "Quartz Piezoelectrics",
+   "sottocategoria": "glass",
+   "sezione": "mined",
+   "url": "https://luca-casarotto.github.io/materiali/quarzo-piezo.html"
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "schema": 1,
+ "sito": "materiali",
+ "aggiornato": "2026-12-09",
+ "descrizione": "Relazioni materiali–processi documentate dalle fonti di questo sito (Lefteri 2014). Questo file è la fonte autorevole per queste relazioni; il sito gemello ne tiene una copia in relazioni/gemello/.",
+ "copertura": {
+  "stato": "prototipo",
+  "materiali": [
+   "abs",
+   "pp",
+   "pc",
+   "pmma",
+   "alluminio",
+   "acciaio-inox",
+   "faggio",
+   "vetro-sodocalcico",
+   "porcellana",
+   "titanio"
+  ],
+  "nota": "Prototipo di fase B: solo i 10 materiali elencati. Voci tratte dal campo «Si lavora con…» con corrispondenza già presente nei dati (gemello)."
+ },
+ "relazioni": [
+  {
+   "id": "abs--stampaggio-iniezione--lefteri",
+   "materiale": "abs",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "98",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "abs--soffiaggio--lefteri",
+   "materiale": "abs",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "98",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "abs--galvanostegia--lefteri",
+   "materiale": "abs",
+   "processo": "galvanostegia",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "98",
+    "testo": "rivestimento galvanico",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pp--stampaggio-iniezione--lefteri",
+   "materiale": "pp",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "150",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pp--termoformatura--lefteri",
+   "materiale": "pp",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "150",
+    "testo": "termoformatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pp--fustellatura--lefteri",
+   "materiale": "pp",
+   "processo": "fustellatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "150",
+    "testo": "fustellatura e piegatura della lastra",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: Lefteri dice «fustellatura e piegatura della lastra»: la scheda Processi copre la fustellatura",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pc--stampaggio-iniezione--lefteri",
+   "materiale": "pc",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "116",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pc--soffiaggio--lefteri",
+   "materiale": "pc",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "116",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pmma--stampaggio-iniezione--lefteri",
+   "materiale": "pmma",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "148",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminio--lavorazione-cnc--lefteri",
+   "materiale": "alluminio",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "174",
+    "testo": "lavorazione alle macchine utensili",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: Lefteri dice «lavorazione alle macchine utensili», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--piegatura-pressa--lefteri",
+   "materiale": "acciaio-inox",
+   "processo": "piegatura-pressa",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "199",
+    "testo": "piegatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: Lefteri dice «piegatura», più generico della piegatura alla pressa",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--forgiatura--lefteri",
+   "materiale": "acciaio-inox",
+   "processo": "forgiatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "199",
+    "testo": "forgiatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio-inox--imbutitura-profonda--lefteri",
+   "materiale": "acciaio-inox",
+   "processo": "imbutitura-profonda",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "199",
+    "testo": "imbutitura profonda",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "faggio--curvatura-vapore--lefteri",
+   "materiale": "faggio",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "28",
+    "testo": "curvatura a vapore",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "vetro-sodocalcico--soffiatura-vetro--lefteri",
+   "materiale": "vetro-sodocalcico",
+   "processo": "soffiatura-vetro",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "232",
+    "testo": "soffiatura a mano libera o in stampo",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "vetro-sodocalcico--taglio-vetro--lefteri",
+   "materiale": "vetro-sodocalcico",
+   "processo": "taglio-vetro",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "232",
+    "testo": "taglio e incisione a freddo",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "porcellana--colaggio-ceramico--lefteri",
+   "materiale": "porcellana",
+   "processo": "colaggio-ceramico",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "204",
+    "testo": "colaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "porcellana--tornitura-argilla--lefteri",
+   "materiale": "porcellana",
+   "processo": "tornitura-argilla",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "204",
+    "testo": "tornitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "porcellana--pressatura-ceramica--lefteri",
+   "materiale": "porcellana",
+   "processo": "pressatura-ceramica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "204",
+    "testo": "pressatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nome del Lefteri e scheda Processi coincidono; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  }
+ ],
+ "esclusioni": []
+}

@@ -1,0 +1,10 @@
+{
+ "nota": "Impostazioni delle relazioni materiali–processi per questo sito. Gli script sincronizza-gemello.js e verifica-relazioni.js sono identici nei due repository: cambia solo questo file.",
+ "sito": "processi",
+ "url": "https://luca-casarotto.github.io/processi/",
+ "gemello": {
+  "sito": "materiali",
+  "url": "https://luca-casarotto.github.io/materiali/",
+  "percorsoSorgenti": "../../../materiali-design/sorgenti"
+ }
+}
