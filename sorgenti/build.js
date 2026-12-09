@@ -256,7 +256,7 @@ ${metaCondivisione('index', 'Processi produttivi per il design', DESCR_INDICE)}
 <link rel="stylesheet" href="assets/stile.css">
 </head>
 <body>
-<header class="testata"><div class="contenitore"><a href="index.html">Processi produttivi per il design</a><span class="briciole">Indice delle tecnologie</span> <a href="confronto.html">Confronta processi</a></div></header>
+<header class="testata"><div class="contenitore"><a href="index.html">Processi produttivi per il design</a><span class="briciole">Indice delle tecnologie</span> <a href="confronto.html">Confronta processi</a> <a class="altro-sito" href="${esc(statoRelazioni.config.gemello.url)}">Materiali per il design <span class="sr-only">(sito collegato)</span>↗</a></div></header>
 <main id="contenuto" class="contenitore">
 <h1>Processi produttivi per il design</h1>
 <p class="sintesi">Schede illustrate dei ${catalogo.length} processi di formatura, taglio, giunzione e finitura descritti da Thompson, per il corso di laurea triennale in Design (L-4). Ogni scheda ha una vista 3D, uno schema animato del ciclo, caratteristiche, vincoli di progetto e varianti.</p>
@@ -336,7 +336,7 @@ ${metaCondivisione('confronto', 'Confronta processi', DESCR_CONFRONTO)}
 <link rel="stylesheet" href="assets/stile.css">
 </head>
 <body>
-<header class="testata"><div class="contenitore"><a href="index.html">Processi produttivi per il design</a><span class="briciole">Confronta processi</span></div></header>
+<header class="testata"><div class="contenitore"><a href="index.html">Processi produttivi per il design</a><span class="briciole">Confronta processi</span> <a class="altro-sito" href="${esc(statoRelazioni.config.gemello.url)}">Materiali per il design <span class="sr-only">(sito collegato)</span>↗</a></div></header>
 <main id="contenuto" class="contenitore">
 <h1>Confronta processi</h1>
 <p class="sintesi">Metti a confronto da 2 a 4 processi: le caratteristiche sono quelle delle schede, con la pagina del libro.</p>
