@@ -252,7 +252,7 @@ main.contenitore { padding-bottom: 2rem; }
   .testata { position: static !important; border-bottom: 1px solid #999; }
   .sezione, section { break-inside: auto; box-shadow: none !important; }
   h1, h2, h3 { break-after: avoid; }
-  table, figure, .card, .coppia, .compat-voce, .didascalie li { break-inside: avoid; }
+  tr, figure, .card, .coppia, .compat-voce, .didascalie li { break-inside: avoid; }
   .schema-scorri, .tabella-scorri { overflow: visible !important; border: 0; background: none; }
   .schema-scorri svg { min-width: 0 !important; max-width: 100%; }
   .didascalie li, .didascalie li.attiva { background: none !important; border-left-color: #999 !important; }
