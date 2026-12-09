@@ -64,7 +64,7 @@ const varianti = {
     <rect x="80" y="80" width="60" height="16" class="m-finito contorno"/>`],
   roditura: ['Roditura (nibbling)', 'Oltre 85 mm di diametro un solo utensile costa troppo: tanti colpi sovrapposti di un punzone piccolo seguono il contorno.', () => `
     <circle cx="110" cy="62" r="46" fill="none" stroke="var(--testo)" stroke-dasharray="3 3"/>
-    ${Array.from({ length: 16 }, (_, i) => { const a = i / 16 * Math.PI * 2; return `<circle cx="${110 + 46 * Math.cos(a)}" cy="${62 + 46 * Math.sin(a)}" r="9" fill="${FONDO}" stroke="var(--finito)" stroke-width="2"/>`; }).join('')}`],
+    ${Array.from({ length: 16 }, (_, i) => { const a = i / 16 * Math.PI * 2; return `<circle cx="${+(110 + 46 * Math.cos(a)).toFixed(2)}" cy="${+(62 + 46 * Math.sin(a)).toFixed(2)}" r="9" fill="${FONDO}" stroke="var(--finito)" stroke-width="2"/>`; }).join('')}`],
   intaglio: ['Intaglio (notching)', 'Si asporta materiale dal bordo esterno del pezzo.', () => `
     <path d="M20,30 H200 V100 H20 Z" class="m-finito contorno"/>
     <path d="M90,30 H130 V56 H90 Z" fill="${FONDO}" stroke="var(--testo)"/>`],
