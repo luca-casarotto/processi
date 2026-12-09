@@ -16,10 +16,7 @@ const avvisi = [];
 // ---------- Lettura ----------
 const catalogo = JSON.parse(fs.readFileSync(path.join(R, 'catalogo.json'), 'utf8'));
 const template = fs.readFileSync(path.join(R, 'src/template.html'), 'utf8');
-// Fase C, prototipo della struttura parallela in 10 sezioni (report di fase A, §8): solo per le schede
-// elencate qui. Le altre pagine restano identiche finché il prototipo non è approvato.
-const PROTOTIPO = new Set(['stampaggio-iniezione', 'saldatura-arco']);
-const template10 = fs.readFileSync(path.join(R, 'src/template-10.html'), 'utf8');
+// Struttura parallela al sito Materiali in 10 sezioni (report di fase A, §8).
 const compat = require('./relazioni/compatibilita-html');
 const statoRelazioni = compat.carica();
 const pagine = fs.readdirSync(path.join(R, 'dati')).filter((f) => f.endsWith('.json')).sort()
@@ -185,7 +182,7 @@ function pagina(d) {
     PIEDE: PIEDE,
     SCRIPT3D: `<script src="assets/three.min.js"></script>\n<script src="assets/vista3d.js"></script>\n<script src="assets/scene3d/${d.slug}.js"></script>`,
   };
-  if (PROTOTIPO.has(d.slug)) {
+  {
     const a = d.approfondimento;
     const cs = compat.sezione(statoRelazioni, d.slug, { numero: 8, idTitolo: 's-compat' });
     errori.push(...cs.errori.map((e) => `${d.slug}: ${e}`));
@@ -209,17 +206,13 @@ function pagina(d) {
   </dl>`,
       PRECSUCC: `<nav class="prec-succ" aria-label="Scheda precedente e successiva">${nav(ordinate[k - 1], 'prev', '← Precedente')}${nav(ordinate[k + 1], 'next', 'Successiva →')}</nav>`,
     });
-    const html = template10.replace(/\{\{([A-Z0-9_]+)\}\}/g, (_, k2) => {
+    const html = template.replace(/\{\{([A-Z0-9_]+)\}\}/g, (_, k2) => {
       if (!(k2 in sostituzioni)) { errori.push(`${d.slug}: segnaposto {{${k2}}} senza valore`); return ''; }
       return sostituzioni[k2];
     });
     errori.push(...compat.controllaHtml(statoRelazioni, d.slug, html).map((e) => `${d.slug}: ${e}`));
     return html;
   }
-  return template.replace(/\{\{([A-Z0-9_]+)\}\}/g, (_, k) => {
-    if (!(k in sostituzioni)) { errori.push(`${d.slug}: segnaposto {{${k}}} senza valore`); return ''; }
-    return sostituzioni[k];
-  });
 }
 
 function indice() {
