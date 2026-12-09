@@ -16,6 +16,12 @@ const avvisi = [];
 // ---------- Lettura ----------
 const catalogo = JSON.parse(fs.readFileSync(path.join(R, 'catalogo.json'), 'utf8'));
 const template = fs.readFileSync(path.join(R, 'src/template.html'), 'utf8');
+// Fase C, prototipo della struttura parallela in 10 sezioni (report di fase A, §8): solo per le schede
+// elencate qui. Le altre pagine restano identiche finché il prototipo non è approvato.
+const PROTOTIPO = new Set(['stampaggio-iniezione', 'saldatura-arco']);
+const template10 = fs.readFileSync(path.join(R, 'src/template-10.html'), 'utf8');
+const compat = require('./relazioni/compatibilita-html');
+const statoRelazioni = compat.carica();
 const pagine = fs.readdirSync(path.join(R, 'dati')).filter((f) => f.endsWith('.json')).sort()
   .map((f) => JSON.parse(fs.readFileSync(path.join(R, 'dati', f), 'utf8')));
 const pronte = new Set(pagine.map((p) => p.slug));
@@ -128,10 +134,10 @@ function coppiaMini(mod, chiave, slug) {
   return `<div class="coppia">${fig('ok', 'si', 'Corretto')}${fig('ko', 'no', 'Da evitare')}</div>`;
 }
 
-function bloccoVincoli(d, mod) {
+function bloccoVincoli(d, mod, { conApprofondimento = true } = {}) {
   const card = d.vincoli.map((v) => `<article class="card"><h3>${esc(v.titolo)}</h3>${coppiaMini(mod, v.mini, d.slug)}<p>${nd(v.spiegazione)}${pag(v.pag)}</p>${v.ocr ? `<p class="nota-ocr">${nd(v.ocr)}</p>` : ''}</article>`);
   let html = `<div class="griglia-card">${card.join('\n')}</div>`;
-  if (d.approfondimento) {
+  if (d.approfondimento && conApprofondimento) {
     const a = d.approfondimento;
     html += `<aside class="approfondimento"><h3>${esc(a.titolo)}</h3><p>${esc(a.testo)}${pag(a.pag)}</p></aside>`;
   }
@@ -179,6 +185,37 @@ function pagina(d) {
     PIEDE: PIEDE,
     SCRIPT3D: `<script src="assets/three.min.js"></script>\n<script src="assets/vista3d.js"></script>\n<script src="assets/scene3d/${d.slug}.js"></script>`,
   };
+  if (PROTOTIPO.has(d.slug)) {
+    const a = d.approfondimento;
+    const cs = compat.sezione(statoRelazioni, d.slug, { numero: 8, idTitolo: 's-compat' });
+    errori.push(...cs.errori.map((e) => `${d.slug}: ${e}`));
+    const ordinate = catalogo.filter((c) => pronte.has(c.slug));
+    const k = ordinate.findIndex((c) => c.slug === d.slug);
+    const nav = (c, rel, et) => (c ? `<a rel="${rel}" href="${c.slug}.html"><span class="pn-et">${et}</span> ${esc(c.titolo)}</a>` : '<span></span>');
+    Object.assign(sostituzioni, {
+      ID_PARTE: slugify(d.parte),
+      URL_ALTRO_SITO: esc(statoRelazioni.config.gemello.url),
+      VINCOLI: bloccoVincoli(d, mod, { conApprofondimento: false }),
+      APPROFONDIMENTO: a ? `<aside class="approfondimento"><h3>${esc(a.titolo)}</h3><p>${esc(a.testo)}${pag(a.pag)}</p></aside>` : '',
+      COMPATIBILITA: cs.html,
+      RIEPILOGO: `<p class="avvertenza">Riepilogo generato dai dati di questa scheda.</p>
+  <dl class="riepilogo">
+  <dt>Classificazione</dt><dd>${esc(d.parte)} › ${esc(d.categoria)}</dd>
+  <dt>Fasi del ciclo</dt><dd>${d.schema.fasi.length}</dd>
+  <dt>Vincoli progettuali</dt><dd>${d.vincoli.length}</dd>
+  <dt>Varianti descritte</dt><dd>${d.varianti.length}</dd>
+  <dt>Materiali compatibili verificati</dt><dd>${cs.numero ? `<a href="#compatibilita">${cs.numero}</a>` : 'nessuno per ora (in verifica)'}</dd>
+  <dt>Pagine del libro</dt><dd>Thompson, pp. ${esc(d.fonte.pagine)}</dd>
+  </dl>`,
+      PRECSUCC: `<nav class="prec-succ" aria-label="Scheda precedente e successiva">${nav(ordinate[k - 1], 'prev', '← Precedente')}${nav(ordinate[k + 1], 'next', 'Successiva →')}</nav>`,
+    });
+    const html = template10.replace(/\{\{([A-Z0-9_]+)\}\}/g, (_, k2) => {
+      if (!(k2 in sostituzioni)) { errori.push(`${d.slug}: segnaposto {{${k2}}} senza valore`); return ''; }
+      return sostituzioni[k2];
+    });
+    errori.push(...compat.controllaHtml(statoRelazioni, d.slug, html).map((e) => `${d.slug}: ${e}`));
+    return html;
+  }
   return template.replace(/\{\{([A-Z0-9_]+)\}\}/g, (_, k) => {
     if (!(k in sostituzioni)) { errori.push(`${d.slug}: segnaposto {{${k}}} senza valore`); return ''; }
     return sostituzioni[k];

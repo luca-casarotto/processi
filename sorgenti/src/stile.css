@@ -205,3 +205,39 @@ th { width: 28%; font-weight: 600; background: #f6f7f9; }
 .piede a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .piede a:hover, .piede a:focus-visible { color: var(--testo); }
 main.contenitore { padding-bottom: 2rem; }
+
+/* ---- Fase C, prototipo della scheda in 10 sezioni ---- */
+.testata .altro-sito { margin-left: auto; font-size: .9rem; white-space: nowrap; }
+.briciole-pagina { font-size: .9rem; color: var(--testo-2); margin: 1rem 0 0; }
+/* come nel sito Materiali; la numerazione parte da 2 perché la sezione 1 è il titolo */
+.indice-scheda ol { display: flex; flex-wrap: wrap; gap: .3rem .5rem; list-style: none; padding: 0; margin: 1rem 0 0; counter-reset: s 1; }
+.indice-scheda li { counter-increment: s; }
+.indice-scheda a { display: inline-block; padding: .3rem .7rem; border: 1px solid var(--bordo); border-radius: 999px; background: var(--carta); text-decoration: none; font-size: .9rem; }
+.indice-scheda a::before { content: counter(s) " · "; color: var(--testo-2); }
+.avvertenza { color: var(--testo-2); font-size: .95rem; }
+.riepilogo { display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1rem; margin: .5rem 0 0; }
+.riepilogo dt { font-weight: 600; color: var(--testo-2); }
+.riepilogo dd { margin: 0; }
+.compat-nota { color: var(--testo-2); max-width: 70ch; }
+.compat-elenco { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .6rem; }
+.compat-voce { display: grid; grid-template-columns: minmax(11rem, max-content) 1fr; gap: .15rem 1rem; padding: .6rem .8rem; background: var(--carta); border: 1px solid var(--bordo); border-radius: var(--raggio); }
+.compat-livello { grid-row: span 3; font-size: .9em; color: var(--testo-2); }
+.compat-simbolo { font-size: 1.1em; color: var(--testo); }
+.compat-nome { font-weight: 600; }
+.compat-sigla, .compat-ruolo { font-weight: 400; color: var(--testo-2); }
+.compat-condizioni, .compat-fonti { grid-column: 2; font-size: .9em; color: var(--testo-2); }
+.prec-succ { display: flex; justify-content: space-between; gap: 1rem; margin: 2.5rem 0 1rem; padding-top: 1rem; border-top: 1px solid var(--bordo); }
+.prec-succ a { max-width: 48%; }
+.prec-succ a[rel="next"] { text-align: right; margin-left: auto; }
+.pn-et { display: block; font-size: .85em; color: var(--testo-2); }
+@media (max-width: 560px) {
+  .riepilogo { grid-template-columns: 1fr; }
+  .riepilogo dd { margin-bottom: .4rem; }
+  .compat-voce { grid-template-columns: 1fr; }
+  .compat-livello { grid-row: auto; }
+  .compat-condizioni, .compat-fonti { grid-column: 1; }
+}
+@media print {
+  .prec-succ, .indice-scheda { display: none; }
+  .compat-voce { break-inside: avoid; }
+}
