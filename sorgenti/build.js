@@ -261,6 +261,71 @@ ${PIEDE}
 </html>
 `;
 }
+// ---------- Comparatore (fase D, prototipo: nessun collegamento dal resto del sito finché non è approvato) ----------
+function datiConfronto() {
+  const perSlug = new Map(pagine.map((d) => [d.slug, d]));
+  const ordinate = catalogo.filter((c) => perSlug.has(c.slug));
+  const gruppi = [];
+  for (const c of ordinate) {
+    const t = `${c.parte.replace(/^Parte \d+ – /, '')}: ${c.categoria}`;
+    let g = gruppi.find((x) => x.titolo === t);
+    if (!g) gruppi.push(g = { id: slugify(t), titolo: t, voci: [] });
+    g.voci.push(c.slug);
+  }
+  const valori = {};
+  for (const c of ordinate) {
+    const d = perSlug.get(c.slug);
+    valori[c.slug] = {};
+    for (const [k] of CAMPI) {
+      const x = d.caratteristiche[k];
+      const vuoto = !x || /^\s*n\.d\.?\s*$/.test(x.valore);
+      valori[c.slug][k] = { celle: [vuoto
+        ? { classe: 'nd', confronto: 'n.d.', pag: x && x.pag, ocr: x && x.ocr }
+        : { classe: 'testo', v: x.valore, confronto: x.valore, pag: x.pag, ocr: x.ocr }] };
+    }
+  }
+  return {
+    sito: 'processi', chiaveMemoria: 'processi-comparison', righe: CAMPI.map(([id, nome]) => ({ id, nome })), gruppi, valori,
+    schede: ordinate.map((c) => ({ slug: c.slug, nome: c.titolo, altriNomi: c.titoloOriginale, sottotitolo: c.categoria, url: c.slug + '.html', pagine: c.pagine })),
+    testi: {
+      titoloScelta: 'Scegli da 2 a 4 processi', diverse: 'descrizioni diverse',
+      istruzioni: 'Apri un gruppo e spunta i processi. La scelta resta salvata in questo browser e nell’indirizzo della pagina, che puoi condividere.',
+      etichettaFiltro: 'Cerca un processo', segnapostoFiltro: 'es. saldatura, vetro, injection…',
+      selezionaAlmeno: 'Scegli almeno due processi per vedere il confronto.', intestazioneRighe: 'Caratteristica',
+      nessunaRiga: 'Nessuna caratteristica con dati per tutte le schede scelte: togli l’opzione «Solo le proprietà con dati per tutte le schede».',
+      avvertenza: 'Le caratteristiche sono riportate come nelle schede, con la pagina del libro di Thompson (2007). Sono descrizioni, non misure omogenee: parole come «basso» o «alto» valgono all’interno della singola scheda e non sono una scala comune. Il confronto non indica quale processo sia migliore: dipende dal progetto.',
+    },
+    csv: {
+      intestazione: ['Processo', 'Nome originale', 'Caratteristica', 'Testo come nella scheda', 'Nota sulla scansione', 'Fonte e pagina'],
+      fonti: 'Thompson, R. (2007). Manufacturing Processes for Design Professionals. London: Thames & Hudson.',
+      nomeFile: 'confronto-processi-{schede}.csv',
+    },
+  };
+}
+function paginaConfronto() {
+  return `<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confronta processi – Processi produttivi per il design</title>
+<link rel="stylesheet" href="assets/stile.css">
+</head>
+<body>
+<header class="testata"><div class="contenitore"><a href="index.html">Processi produttivi per il design</a><span class="briciole">Confronta processi</span></div></header>
+<main id="contenuto" class="contenitore">
+<h1>Confronta processi</h1>
+<p class="sintesi">Metti a confronto da 2 a 4 processi: le caratteristiche sono quelle delle schede, con la pagina del libro.</p>
+<p class="conf-perche">Qui non ci sono grafici: nel libro le caratteristiche (costi, volumi, tempi, tolleranze) sono descrizioni con numeri eterogenei dentro le frasi. Trasformarle in punti o in curve vorrebbe dire inventare una scala che la fonte non dà.</p>
+<div id="confronto" class="confronto"><p>Il confronto richiede JavaScript. Le stesse informazioni sono nelle schede dei processi, raggiungibili dall’<a href="index.html">indice</a>.</p></div>
+</main>
+${PIEDE}
+<script src="assets/confronto-comune.js" defer></script>
+<script src="assets/confronto-processi.js" defer></script>
+</body>
+</html>
+`;
+}
 function slugify(s) { return s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
 
 // ---------- Generazione ----------
@@ -269,7 +334,7 @@ if (errori.length) { console.error('ERRORI nei dati:\n - ' + errori.join('\n - '
 
 fs.mkdirSync(path.join(ASSETS, 'scene3d'), { recursive: true });
 // Nessun file viene cancellato: le pagine vengono sovrascritte.
-fs.copyFileSync(path.join(R, 'src/stile.css'), path.join(ASSETS, 'stile.css'));
+fs.writeFileSync(path.join(ASSETS, 'stile.css'), fs.readFileSync(path.join(R, 'src/stile.css'), 'utf8') + '\n' + fs.readFileSync(path.join(R, 'src/confronto/confronto.css'), 'utf8'));
 fs.copyFileSync(path.join(R, 'src/app.js'), path.join(ASSETS, 'app.js'));
 fs.copyFileSync(path.join(R, 'src/vista3d.js'), path.join(ASSETS, 'vista3d.js'));
 fs.copyFileSync(path.join(R, 'src/vendor/three.min.js'), path.join(ASSETS, 'three.min.js'));
@@ -279,6 +344,9 @@ for (const d of pagine) {
   fs.copyFileSync(path.join(R, 'src/scene3d', d.slug + '.js'), path.join(ASSETS, 'scene3d', d.slug + '.js'));
 }
 fs.writeFileSync(path.join(SITO, 'index.html'), indice());
+fs.writeFileSync(path.join(SITO, 'confronto.html'), paginaConfronto());
+fs.writeFileSync(path.join(ASSETS, 'confronto-dati.json'), JSON.stringify(datiConfronto()));
+for (const f of ['confronto-comune.js', 'confronto-processi.js']) fs.copyFileSync(path.join(R, 'src/confronto', f), path.join(ASSETS, f));
 if (errori.length) { console.error('ERRORI in generazione:\n - ' + errori.join('\n - ')); process.exit(1); }
 
 // ---------- Controlli di accettazione ----------
@@ -317,7 +385,7 @@ const PATTERN = /perspective|rotate[XY]|translateZ|preserve-3d|three|webgl|vista
 const trovati = [...fileSito, ...tutti(path.join(R, 'src'))].filter((f) => PATTERN.test(fs.readFileSync(f, 'utf8'))).map(rel).sort();
 const ammessi = (f) => /^sito\/[a-z0-9-]+\.html$/.test(f) || /^sito\/assets\/(three\.min\.js|vista3d\.js|scene3d\/.+\.js)$/.test(f) || /^src\/(vista3d\.js|vendor\/.+|scene3d\/.+\.js)$/.test(f) || /^(sito\/assets|src)\/stile\.css$/.test(f);
 const obsoleti = trovati.filter((f) => /viste3d\//.test(f));
-const fuoriPosto = trovati.filter((f) => !ammessi(f) && !obsoleti.includes(f) && f !== 'sito/index.html');
+const fuoriPosto = trovati.filter((f) => !ammessi(f) && !obsoleti.includes(f) && f !== 'sito/index.html' && f !== 'sito/confronto.html');
 if (fuoriPosto.length) errori.push('codice 3D in file non previsti: ' + fuoriPosto.join(', '));
 if (obsoleti.length) avvisi.push('file della vecchia assonometria SVG, non più usati (da cancellare con il tuo consenso): ' + obsoleti.join(', '));
 for (const d of pagine) {
