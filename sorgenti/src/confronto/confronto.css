@@ -1,5 +1,5 @@
 /* ---- Comparatore (fase D): identico nei due siti; usa solo i token di colore del sito ---- */
-.confronto { margin-top: 1rem; }
+.confronto { margin-top: 1rem; min-height: 100vh; } /* spazio riservato: il piede non salta quando il comparatore si carica */
 .confronto [hidden] { display: none !important; }
 .conf-perche { color: var(--testo-2); max-width: 80ch; }
 .conf-scelta, .conf-risultato, .conf-grafico { background: var(--carta); border: 1px solid var(--bordo); border-radius: var(--raggio); padding: 1.1rem; margin: 1.2rem 0; }
