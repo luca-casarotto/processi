@@ -5,6 +5,7 @@
 //   node relazioni/sincronizza-gemello.js                 mostra che cosa cambierebbe (non scrive)
 //   node relazioni/sincronizza-gemello.js --scrivi        aggiorna relazioni/gemello/
 //   node relazioni/sincronizza-gemello.js --da <cartella> legge i sorgenti del gemello da un'altra cartella
+//   node relazioni/sincronizza-gemello.js --anche-non-salvati  accetta modifiche non ancora salvate nel gemello (solo per prove)
 //
 // Legge il repository gemello SOLO IN LETTURA. Prima di scrivere controlla l'integrità
 // (slug esistenti, schema, voci doppie, fonti); se trova errori si ferma senza scrivere.
@@ -37,6 +38,16 @@ function commitDi(repo) {
     return { ramo: ref.replace('refs/heads/', ''), commit: packed ? packed.split(' ')[0] : 'sconosciuto' };
   } catch (e) { return { ramo: 'sconosciuto', commit: 'sconosciuto' }; }
 }
+
+// la copia deve corrispondere a un commit del gemello: niente modifiche non salvate nei file letti
+// (salvo --anche-non-salvati, per le prove). Se git non è disponibile, solo un avviso.
+try {
+  const { execFileSync } = require('child_process');
+  const sporchi = execFileSync('git', ['-C', path.resolve(SORG_G, '..'), 'status', '--porcelain', '--',
+    'sorgenti/relazioni/relazioni.json', 'sorgenti/relazioni/relazioni-comuni.js', 'sorgenti/catalogo.json', 'sorgenti/dati'], { encoding: 'utf8' }).trim();
+  if (sporchi && !process.argv.includes('--anche-non-salvati'))
+    esci(`il repository gemello ha modifiche non salvate nei file da copiare:\n${sporchi}\nFai prima il commit nel gemello (oppure usa --anche-non-salvati per una prova).`);
+} catch (e) { if (e.status === undefined) console.warn('avviso: git non disponibile, non posso controllare le modifiche non salvate del gemello'); else throw e; }
 
 const testoRel = fs.readFileSync(path.join(SORG_G, 'relazioni', 'relazioni.json'), 'utf8');
 const relG = JSON.parse(testoRel);

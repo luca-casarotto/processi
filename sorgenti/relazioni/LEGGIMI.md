@@ -109,7 +109,7 @@ node relazioni/sincronizza-gemello.js --scrivi   # aggiorna gemello/
 node relazioni/verifica-relazioni.js
 ```
 
-Lo script si ferma senza scrivere se i dati dell'altro sito hanno errori: slug inesistenti, voci doppie, fonti mancanti, esclusioni in conflitto.
+Lo script si ferma senza scrivere se i dati dell'altro sito hanno errori: slug inesistenti, voci doppie, fonti mancanti, esclusioni in conflitto. Si ferma anche se nell'altro repository ci sono modifiche non salvate (senza commit) nei file da copiare: la copia deve sempre corrispondere al commit registrato in `gemello/origine.json`.
 
 Se `relazioni-comuni.js` è diverso nei due repository, lo script lo segnala. Copia la versione aggiornata nell'altro repository.
 

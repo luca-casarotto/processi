@@ -245,7 +245,7 @@
    "fonte": {
     "libro": "thompson",
     "pagina": "300–301",
-    "testo": "utile per POM, PE, PA e PP, difficili da saldare a ultrasuoni o incollare.",
+    "testo": "utile per POM, PE, PA e PP, difficili da saldare a ultrasuoni o incollare. … Solo materiali uguali, salvo ABS, PMMA e PC fra loro.",
     "campo": "caratteristiche.materiali"
    },
    "verifica": {
@@ -933,7 +933,7 @@
    "fonte": {
     "libro": "thompson",
     "pagina": "92–94",
-    "testo": "Leghe superplastiche di alluminio (le più comuni 5083, 2004, 7475), di magnesio e di titanio.",
+    "testo": "Leghe superplastiche di alluminio (le più comuni 5083, 2004, 7475), di magnesio e di titanio. … Con il diaframma anche leghe non superplastiche (2014, 2024, 2219, 6061).",
     "campo": "caratteristiche.materiali"
    },
    "verifica": {
@@ -1900,7 +1900,7 @@
    "fonte": {
     "libro": "thompson",
     "pagina": "80",
-    "testo": "Acciaio dolce e inossidabile, ottone, rame, alluminio, titanio."
+    "testo": "Mandrini in legno, plastica, alluminio o acciaio."
    },
    "motivo": "menzione come materiale dei mandrini (attrezzatura); la relazione resta per la menzione come materiale del pezzo"
   }
