@@ -390,7 +390,8 @@ const fileSito = RADICE
   ? [...fs.readdirSync(SITO).filter((f) => f.endsWith('.html')).map((f) => path.join(SITO, f)), ...tutti(ASSETS)]
   : tutti(SITO);
 // I nomi nei controlli restano «sito/…» in entrambi i casi, così le regole sui file ammessi non cambiano.
-const rel = (f) => (f.startsWith(SITO + path.sep) ? 'sito/' + path.relative(SITO, f) : path.relative(R, f));
+// (in modalità radice i sorgenti stanno dentro la cartella di uscita: si riconoscono per primi)
+const rel = (f) => (f.startsWith(R + path.sep) ? path.relative(R, f) : 'sito/' + path.relative(SITO, f));
 if (RADICE) {
   const attese = new Set([...pagine.map((d) => d.slug + '.html'), 'index.html', 'confronto.html']);
   const estranee = fs.readdirSync(SITO).filter((f) => f.endsWith('.html') && !attese.has(f));
