@@ -12,6 +12,7 @@
 <header class="testata">
   <div class="contenitore">
     <a href="index.html">Processi produttivi per il design</a>
+    <a href="confronto.html">Confronta processi</a>
     <a class="altro-sito" href="{{URL_ALTRO_SITO}}">Materiali per il design <span class="sr-only">(sito collegato)</span>↗</a>
   </div>
 </header>
@@ -24,6 +25,7 @@
   <h1 id="titolo">{{TITOLO}}</h1>
   <p class="originale" lang="en">{{TITOLO_ORIGINALE}}</p>
   <p class="categoria">{{PARTE}} · {{CATEGORIA}}</p>
+  <p class="conf-pulsante" data-confronta="{{SLUG}}" data-chiave="processi-comparison" data-nome="{{TITOLO}}" hidden><button type="button" aria-pressed="false">Aggiungi al confronto</button> <span class="conf-pulsante-stato"></span> <a href="confronto.html" hidden>Apri il confronto</a></p>
   <p class="sintesi">{{SINTESI}}</p>
   <nav class="indice-scheda" aria-label="Sezioni della scheda"><ol>
     <li><a href="#s-riepilogo">Riepilogo</a></li><li><a href="#s-come">Come funziona</a></li><li><a href="#s-schema">Schema del ciclo</a></li><li><a href="#s-scheda">Caratteristiche</a></li><li><a href="#s-vincoli">Vincoli</a></li><li><a href="#s-varianti">Varianti</a></li><li><a href="#compatibilita">Materiali compatibili</a></li><li><a href="#s-correlati">Processi correlati</a></li><li><a href="#s-fonte">Fonte</a></li>
@@ -87,6 +89,7 @@
 </main>
 {{PIEDE}}
 <script src="assets/app.js"></script>
+<script src="assets/confronto-pulsante.js" defer></script>
 {{SCRIPT3D}}
 </body>
 </html>

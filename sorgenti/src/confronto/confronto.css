@@ -78,3 +78,12 @@
   .conf-tabella tr { break-inside: avoid; }
   .conf-grafico { break-before: page; }
 }
+/* Pulsante nelle schede */
+.conf-pulsante { display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: center; margin: .6rem 0 1rem; }
+.conf-pulsante button { font: inherit; padding: .4rem .8rem; border: 1px solid var(--testo-2); border-radius: 6px; background: var(--carta); color: var(--testo); cursor: pointer; }
+.conf-pulsante button[aria-pressed="true"] { border-color: var(--accento); box-shadow: inset 0 0 0 1px var(--accento); }
+.conf-pulsante button:disabled { opacity: .55; cursor: not-allowed; }
+.conf-pulsante button:focus-visible, .conf-pulsante a:focus-visible { outline: 3px solid var(--accento); outline-offset: 2px; }
+.conf-pulsante-stato { color: var(--testo-2); font-size: .92rem; }
+.conf-pulsante[hidden] { display: none; }
+@media print { .conf-pulsante { display: none !important; } }

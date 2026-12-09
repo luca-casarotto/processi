@@ -175,7 +175,7 @@ function bloccoFonte(d) {
 function pagina(d) {
   const mod = require(`./src/schemi/${d.slug}`);
   const sostituzioni = {
-    TITOLO: esc(d.titolo), TITOLO_ORIGINALE: esc(d.titoloOriginale), PARTE: esc(d.parte), CATEGORIA: esc(d.categoria),
+    SLUG: d.slug, TITOLO: esc(d.titolo), TITOLO_ORIGINALE: esc(d.titoloOriginale), PARTE: esc(d.parte), CATEGORIA: esc(d.categoria),
     SINTESI: esc(d.sintesi), SINTESI_ATTR: esc(d.sintesi),
     SCHEMA: bloccoSchema(d, mod), VISTA3D: '', COME: bloccoCome(d), SCHEDA: bloccoScheda(d),
     VINCOLI: bloccoVincoli(d, mod), VARIANTI: bloccoVarianti(d, mod), CORRELATI: bloccoCorrelati(d), FONTE: bloccoFonte(d),
@@ -234,7 +234,7 @@ function indice() {
 <link rel="stylesheet" href="assets/stile.css">
 </head>
 <body>
-<header class="testata"><div class="contenitore"><a href="index.html">Processi produttivi per il design</a><span class="briciole">Indice delle tecnologie</span></div></header>
+<header class="testata"><div class="contenitore"><a href="index.html">Processi produttivi per il design</a><span class="briciole">Indice delle tecnologie</span> <a href="confronto.html">Confronta processi</a></div></header>
 <main id="contenuto" class="contenitore">
 <h1>Processi produttivi per il design</h1>
 <p class="sintesi">Schede illustrate dei ${catalogo.length} processi di formatura, taglio, giunzione e finitura descritti da Thompson, per il corso di laurea triennale in Design (L-4). Ogni scheda ha una vista 3D, uno schema animato del ciclo, caratteristiche, vincoli di progetto e varianti.</p>
@@ -346,7 +346,7 @@ for (const d of pagine) {
 fs.writeFileSync(path.join(SITO, 'index.html'), indice());
 fs.writeFileSync(path.join(SITO, 'confronto.html'), paginaConfronto());
 fs.writeFileSync(path.join(ASSETS, 'confronto-dati.json'), JSON.stringify(datiConfronto()));
-for (const f of ['confronto-comune.js', 'confronto-processi.js']) fs.copyFileSync(path.join(R, 'src/confronto', f), path.join(ASSETS, f));
+for (const f of ['confronto-comune.js', 'confronto-processi.js', 'confronto-pulsante.js']) fs.copyFileSync(path.join(R, 'src/confronto', f), path.join(ASSETS, f));
 if (errori.length) { console.error('ERRORI in generazione:\n - ' + errori.join('\n - ')); process.exit(1); }
 
 // ---------- Controlli di accettazione ----------
