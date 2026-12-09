@@ -7,7 +7,12 @@
   'use strict';
   var T = window.THREE;
   var scene = {};
-  window.Vista3D = { registra: function (slug, f) { scene[slug] = f; } };
+  var pronto = false;
+  // Una scena registrata dopo l'avvio (caricamento differito) parte subito; ogni vista parte una volta sola.
+  window.Vista3D = { registra: function (slug, f) {
+    scene[slug] = f;
+    if (pronto) document.querySelectorAll('.vista-3d[data-scena="' + slug + '"]').forEach(avvia);
+  } };
   var riduci = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Palette condivisa con stile.css: toni neutri da studio + un accento (materiale in lavorazione).
@@ -145,11 +150,13 @@
 
   // Costruzione della vista --------------------------------------------------
   function avvia(box) {
+    if (box._avviata) return;
     var slug = box.getAttribute('data-scena');
     var costruisci = scene[slug];
     var contenitore = box.querySelector('.tela-3d');
     var schema = box.closest('.schema');
     if (!costruisci || !contenitore) return;
+    box._avviata = true;
 
     var renderer;
     try {
@@ -300,6 +307,6 @@
     ciclo();
   }
 
-  function init() { document.querySelectorAll('.vista-3d[data-scena]').forEach(avvia); }
+  function init() { pronto = true; document.querySelectorAll('.vista-3d[data-scena]').forEach(avvia); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

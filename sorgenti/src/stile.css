@@ -241,3 +241,24 @@ main.contenitore { padding-bottom: 2rem; }
   .prec-succ, .indice-scheda { display: none; }
   .compat-voce { break-inside: avoid; }
 }
+
+/* ---- Stampa A4 (fase E): identica nei due siti. Si stampano testo, schemi 2D e tabelle;
+   menu, pulsanti e vista 3D (che non si stampa in modo affidabile) restano fuori: la sua
+   descrizione testuale invece si stampa. ---- */
+@media print {
+  @page { size: A4; margin: 15mm 14mm; }
+  html, body { background: #fff !important; color: #000; font-size: 10.5pt; }
+  .salta, .nav-principale, .altro-sito, .conf-pulsante, .controlli, .controlli-3d, .tela-cornice, .suggerimento, .btn-anim, .prec-succ, .indice-scheda { display: none !important; }
+  .testata { position: static !important; border-bottom: 1px solid #999; }
+  .sezione, section { break-inside: auto; box-shadow: none !important; }
+  h1, h2, h3 { break-after: avoid; }
+  table, figure, .card, .coppia, .compat-voce, .didascalie li { break-inside: avoid; }
+  .schema-scorri, .tabella-scorri { overflow: visible !important; border: 0; background: none; }
+  .schema-scorri svg { min-width: 0 !important; max-width: 100%; }
+  .didascalie li, .didascalie li.attiva { background: none !important; border-left-color: #999 !important; }
+  .rimando-fase { border: 0; padding: 0; color: #000; font-weight: 700; }
+  a { color: #000; text-decoration: underline; }
+  * { animation: none !important; transition: none !important; }
+}
+
+.schema-scorri:focus-visible, .tabella-scorri:focus-visible { outline: 3px solid var(--accento); outline-offset: 2px; }

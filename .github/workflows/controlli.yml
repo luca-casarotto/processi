@@ -1,0 +1,22 @@
+# Controlli automatici (fase E). Solo verifica: non pubblica, non modifica il repository, non usa segreti.
+# 1. la build passa tutti i suoi controlli (link, SVG, sezioni, campi, codice 3D solo dove previsto);
+# 2. le pagine nella radice sono identiche a quelle che la build produce dai sorgenti.
+name: Controlli
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build con controlli, nella radice
+        run: node build.js --radice
+        working-directory: sorgenti
+      - name: Il sito pubblicato corrisponde ai sorgenti
+        run: git status --porcelain && git diff --exit-code && test -z "$(git status --porcelain)"

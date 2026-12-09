@@ -149,3 +149,67 @@
     schemi[0].box.scrollIntoView({ behavior: riduci ? 'auto' : 'smooth', block: 'start' });
   });
 })();
+
+// ---- Aree che scorrono in orizzontale (fase E, identico nei due siti): raggiungibili da tastiera
+// solo quando scorrono davvero, con un nome preso dal titolo dello schema o della tabella ----
+(function () {
+  'use strict';
+  var aree = [].slice.call(document.querySelectorAll('.schema-scorri, .tabella-scorri'));
+  if (!aree.length) return;
+  function nome(a) {
+    var t = a.querySelector('svg > title, caption');
+    return (t && t.textContent.trim()) || (a.classList.contains('schema-scorri') ? 'Schema' : 'Tabella');
+  }
+  function aggiorna() {
+    aree.forEach(function (a) {
+      if (a.scrollWidth > a.clientWidth + 1) {
+        a.setAttribute('tabindex', '0'); a.setAttribute('role', 'region');
+        a.setAttribute('aria-label', nome(a) + ' (scorre in orizzontale)');
+      } else if (a.getAttribute('role') === 'region') {
+        a.removeAttribute('tabindex'); a.removeAttribute('role'); a.removeAttribute('aria-label');
+      }
+    });
+  }
+  aggiorna();
+  var attesa; window.addEventListener('resize', function () { clearTimeout(attesa); attesa = setTimeout(aggiorna, 200); });
+})();
+
+// ---- Caricamento differito della vista spaziale (fase E, prototipo) ----
+// Se la vista ha data-carica, i suoi script (libreria, runtime, scena) si scaricano solo quando la vista
+// si avvicina allo schermo, uno dopo l'altro e nell'ordine dato. Senza IntersectionObserver si caricano subito.
+(function () {
+  'use strict';
+  var viste = [].slice.call(document.querySelectorAll('[data-scena][data-carica]'));
+  if (!viste.length) return;
+  function carica(box) {
+    if (box._caricata) return;
+    box._caricata = true;
+    var file = box.getAttribute('data-carica').split(' ');
+    (function prossimo(i) {
+      if (i >= file.length) return;
+      var s = document.createElement('script');
+      s.src = file[i];
+      s.onload = function () { prossimo(i + 1); };
+      s.onerror = function () {
+        var t = box.querySelector('.tela-cornice');
+        if (t) t.insertAdjacentHTML('beforeend', '<p class="avviso-3d">La vista 3D non si è caricata. Lo schema in sezione qui sotto mostra lo stesso ciclo.</p>');
+      };
+      document.body.appendChild(s);
+    })(0);
+  }
+  if (!('IntersectionObserver' in window)) { viste.forEach(carica); return; }
+  var oss = new IntersectionObserver(function (voci) {
+    voci.forEach(function (v) { if (v.isIntersecting) { oss.unobserve(v.target); carica(v.target); } });
+  }, { rootMargin: '400px 0px' });
+  viste.forEach(function (b) { oss.observe(b); });
+})();
+
+// ---- Stampa (fase E, identico nei due siti): i riquadri chiusi si aprono, così tabelle e fonti finiscono sulla carta ----
+(function () {
+  'use strict';
+  var aperti = [];
+  window.addEventListener('beforeprint', function () {
+    aperti = [].filter.call(document.querySelectorAll('details:not([open])'), function (d) { d.open = true; return true; });
+  });
+  window.addEventListener('afterprint', function () { aperti.forEach(function (d) { d.open = false; }); aperti = []; });
+})();

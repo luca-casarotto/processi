@@ -8,7 +8,10 @@ const C = require('./src/componenti');
 const { esc } = C;
 
 const R = __dirname;
-const SITO = path.join(R, 'sito');
+// D6: con «node build.js --radice» le pagine vanno direttamente nella radice del repository (quella pubblicata
+// da GitHub Pages), come nel sito Materiali; senza opzione restano in sorgenti/sito/, come prima.
+const RADICE = process.argv.includes('--radice');
+const SITO = RADICE ? path.join(R, '..') : path.join(R, 'sito');
 const ASSETS = path.join(SITO, 'assets');
 const errori = [];
 const avvisi = [];
@@ -77,7 +80,7 @@ function bloccoSchema(d, mod) {
   return `<div class="schema" id="schema" data-durate="${f.map((x) => x.durata).join(',')}">
   <div class="schema-griglia">
     <div>
-      <div class="vista-3d" data-scena="${d.slug}" data-alt="${esc(v.alt)}">
+      <div class="vista-3d" data-scena="${d.slug}"${DIFFERITE_3D.has(d.slug) ? ` data-carica="${script3d(d.slug).join(' ')}"` : ''} data-alt="${esc(v.alt)}">
         <div class="tela-cornice"><div class="tela-3d"></div><div class="etichette-3d" aria-hidden="true"></div></div>
         <div class="controlli-3d">
           <button type="button" data-azione="taglio" aria-pressed="true">Spaccato</button>
@@ -172,15 +175,33 @@ function bloccoFonte(d) {
   <p>Testi riformulati in italiano a scopo didattico; tutte le illustrazioni sono originali. I numeri di pagina tra parentesi rimandano al libro. "n.d." indica un dato assente dal libro o illeggibile nella scansione.</p>`;
 }
 
+// Canonical e Open Graph (nessuna immagine di anteprima: il sito non usa immagini raster).
+function metaCondivisione(slug, titolo, descrizione) {
+  const u = statoRelazioni.config.url + (slug === 'index' ? '' : slug + '.html');
+  return `<link rel="canonical" href="${u}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Processi produttivi per il design">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="${esc(titolo)}">
+<meta property="og:description" content="${esc(descrizione)}">
+<meta property="og:url" content="${u}">`;
+}
+const DESCR_INDICE = `Schede illustrate dei ${catalogo.length} processi di formatura, taglio, giunzione e finitura descritti da Thompson, per il corso di laurea triennale in Design (L-4).`;
+const DESCR_CONFRONTO = 'Confronto fra 2 e 4 processi: caratteristiche come nelle schede, con la pagina del libro di Thompson.';
+
+// Fase E, prototipo: schede in cui la vista 3D si scarica solo quando si avvicina allo schermo (app.js).
+const DIFFERITE_3D = new Set(['stampaggio-iniezione']);
+const script3d = (slug) => ['assets/three.min.js', 'assets/vista3d.js', `assets/scene3d/${slug}.js`];
+
 function pagina(d) {
   const mod = require(`./src/schemi/${d.slug}`);
   const sostituzioni = {
     SLUG: d.slug, TITOLO: esc(d.titolo), TITOLO_ORIGINALE: esc(d.titoloOriginale), PARTE: esc(d.parte), CATEGORIA: esc(d.categoria),
-    SINTESI: esc(d.sintesi), SINTESI_ATTR: esc(d.sintesi),
+    SINTESI: esc(d.sintesi), SINTESI_ATTR: esc(d.sintesi), META: metaCondivisione(d.slug, d.titolo, d.sintesi),
     SCHEMA: bloccoSchema(d, mod), VISTA3D: '', COME: bloccoCome(d), SCHEDA: bloccoScheda(d),
     VINCOLI: bloccoVincoli(d, mod), VARIANTI: bloccoVarianti(d, mod), CORRELATI: bloccoCorrelati(d), FONTE: bloccoFonte(d),
     PIEDE: PIEDE,
-    SCRIPT3D: `<script src="assets/three.min.js"></script>\n<script src="assets/vista3d.js"></script>\n<script src="assets/scene3d/${d.slug}.js"></script>`,
+    SCRIPT3D: DIFFERITE_3D.has(d.slug) ? '' : script3d(d.slug).map((f) => `<script src="${f}"></script>`).join('\n'),
   };
   {
     const a = d.approfondimento;
@@ -231,6 +252,8 @@ function indice() {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Processi produttivi per il design – Indice</title>
+<meta name="description" content="${esc(DESCR_INDICE)}">
+${metaCondivisione('index', 'Processi produttivi per il design', DESCR_INDICE)}
 <link rel="stylesheet" href="assets/stile.css">
 </head>
 <body>
@@ -309,6 +332,8 @@ function paginaConfronto() {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Confronta processi – Processi produttivi per il design</title>
+<meta name="description" content="${esc(DESCR_CONFRONTO)}">
+${metaCondivisione('confronto', 'Confronta processi', DESCR_CONFRONTO)}
 <link rel="stylesheet" href="assets/stile.css">
 </head>
 <body>
@@ -345,6 +370,13 @@ for (const d of pagine) {
 }
 fs.writeFileSync(path.join(SITO, 'index.html'), indice());
 fs.writeFileSync(path.join(SITO, 'confronto.html'), paginaConfronto());
+// Sitemap senza date, così la build resta deterministica. robots.txt non serve: in un sito di progetto
+// (…github.io/processi/) i motori di ricerca leggono solo il robots.txt della radice del dominio.
+fs.writeFileSync(path.join(SITO, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${['index', 'confronto', ...pagine.map((d) => d.slug)].map((s) => `  <url><loc>${statoRelazioni.config.url}${s === 'index' ? '' : s + '.html'}</loc></url>`).join('\n')}
+</urlset>
+`);
 fs.writeFileSync(path.join(ASSETS, 'confronto-dati.json'), JSON.stringify(datiConfronto()));
 for (const f of ['confronto-comune.js', 'confronto-processi.js', 'confronto-pulsante.js']) fs.copyFileSync(path.join(R, 'src/confronto', f), path.join(ASSETS, f));
 if (errori.length) { console.error('ERRORI in generazione:\n - ' + errori.join('\n - ')); process.exit(1); }
@@ -353,8 +385,17 @@ if (errori.length) { console.error('ERRORI in generazione:\n - ' + errori.join('
 function tutti(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? tutti(path.join(dir, e.name)) : [path.join(dir, e.name)]);
 }
-const fileSito = tutti(SITO);
-const rel = (f) => path.relative(R, f);
+// File pubblicati: nella radice solo le pagine .html di primo livello e assets/ (non .git, non sorgenti/)
+const fileSito = RADICE
+  ? [...fs.readdirSync(SITO).filter((f) => f.endsWith('.html')).map((f) => path.join(SITO, f)), ...tutti(ASSETS)]
+  : tutti(SITO);
+// I nomi nei controlli restano «sito/…» in entrambi i casi, così le regole sui file ammessi non cambiano.
+const rel = (f) => (f.startsWith(SITO + path.sep) ? 'sito/' + path.relative(SITO, f) : path.relative(R, f));
+if (RADICE) {
+  const attese = new Set([...pagine.map((d) => d.slug + '.html'), 'index.html', 'confronto.html']);
+  const estranee = fs.readdirSync(SITO).filter((f) => f.endsWith('.html') && !attese.has(f));
+  if (estranee.length) avvisi.push('pagine nella radice non prodotte dalla build (non cancellate): ' + estranee.join(', '));
+}
 
 // 1. Nessuna immagine raster
 const raster = fileSito.filter((f) => /\.(jpe?g|png|webp|gif|bmp)$/i.test(f));
@@ -391,7 +432,10 @@ if (obsoleti.length) avvisi.push('file della vecchia assonometria SVG, non più 
 for (const d of pagine) {
   const html = fs.readFileSync(path.join(SITO, d.slug + '.html'), 'utf8');
   if (!/class="schema-svg"/.test(html)) errori.push(d.slug + ': schema 2D mancante');
-  if (!/class="vista-3d"/.test(html) || !/src="assets\/three\.min\.js"/.test(html)) errori.push(d.slug + ': vista 3D mancante');
+  const conScript = DIFFERITE_3D.has(d.slug)
+    ? new RegExp(`data-carica="assets/three\\.min\\.js assets/vista3d\\.js assets/scene3d/${d.slug}\\.js"`).test(html)
+    : /src="assets\/three\.min\.js"/.test(html);
+  if (!/class="vista-3d"/.test(html) || !conScript) errori.push(d.slug + ': vista 3D mancante');
   if (/<script[^>]+src="(https?:)?\/\//.test(html)) errori.push(d.slug + ': script esterno');
   if (html.indexOf('class="vista-3d"') > html.indexOf('class="schema-svg"')) errori.push(d.slug + ': la vista 3D deve precedere lo schema 2D');
 }
@@ -403,7 +447,7 @@ const ndPerPagina = pagine.map((d) => {
 });
 
 // ---------- Rapporto ----------
-console.log(`Pagine generate: ${pagine.length} di ${catalogo.length} (+ index.html)`);
+console.log(`Pagine generate in ${RADICE ? "radice del repository" : "sorgenti/sito"}: ${pagine.length} di ${catalogo.length} (+ index.html, confronto.html)`);
 pagine.forEach((d) => console.log(`  - sito/${d.slug}.html${d.vista3d ? '  [vista spaziale: ' + d.vista3d.tecnica + ']' : ''}`));
 console.log(`Link interni controllati: ${nLink}`);
 console.log(`File con codice 3D: ${trovati.join(', ')}`);
