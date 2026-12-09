@@ -1,6 +1,6 @@
 /* Pulsante «Aggiungi al confronto» nelle schede: identico nei due siti. Legge e scrive la stessa memoria
-   locale del comparatore (chiave nel data-attributo), al massimo 4 schede. Senza JavaScript il blocco resta
-   nascosto: il comparatore è comunque raggiungibile dalla navigazione. */
+   locale del comparatore (chiave nel data-attributo), al massimo 4 schede. Il blocco è visibile fin dal primo
+   disegno (nessuno spostamento della pagina); senza JavaScript lo nasconde una regola in <noscript>. */
 (function () {
   'use strict';
   var MAX = 4;
@@ -41,6 +41,5 @@
   });
   // un'altra scheda aperta in un'altra finestra può cambiare la scelta
   window.addEventListener('storage', function (e) { if (e.key === chiave) aggiorna(false); });
-  box.hidden = false;
   aggiorna(false);
 })();
