@@ -385,7 +385,7 @@ const PATTERN = /perspective|rotate[XY]|translateZ|preserve-3d|three|webgl|vista
 const trovati = [...fileSito, ...tutti(path.join(R, 'src'))].filter((f) => PATTERN.test(fs.readFileSync(f, 'utf8'))).map(rel).sort();
 const ammessi = (f) => /^sito\/[a-z0-9-]+\.html$/.test(f) || /^sito\/assets\/(three\.min\.js|vista3d\.js|scene3d\/.+\.js)$/.test(f) || /^src\/(vista3d\.js|vendor\/.+|scene3d\/.+\.js)$/.test(f) || /^(sito\/assets|src)\/stile\.css$/.test(f);
 const obsoleti = trovati.filter((f) => /viste3d\//.test(f));
-const fuoriPosto = trovati.filter((f) => !ammessi(f) && !obsoleti.includes(f) && f !== 'sito/index.html' && f !== 'sito/confronto.html');
+const fuoriPosto = trovati.filter((f) => !ammessi(f) && !obsoleti.includes(f) && f !== 'sito/index.html');
 if (fuoriPosto.length) errori.push('codice 3D in file non previsti: ' + fuoriPosto.join(', '));
 if (obsoleti.length) avvisi.push('file della vecchia assonometria SVG, non più usati (da cancellare con il tuo consenso): ' + obsoleti.join(', '));
 for (const d of pagine) {

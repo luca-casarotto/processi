@@ -1,5 +1,6 @@
 /* ---- Comparatore (fase D): identico nei due siti; usa solo i token di colore del sito ---- */
 .confronto { margin-top: 1rem; }
+.confronto [hidden] { display: none !important; }
 .conf-perche { color: var(--testo-2); max-width: 80ch; }
 .conf-scelta, .conf-risultato, .conf-grafico { background: var(--carta); border: 1px solid var(--bordo); border-radius: var(--raggio); padding: 1.1rem; margin: 1.2rem 0; }
 .conf-scelta h2, .conf-risultato h2, .conf-grafico h2 { margin-top: 0; }
@@ -55,11 +56,12 @@
 .graf-etichetta { font-size: 13px; font-weight: 600; fill: var(--testo); paint-order: stroke; stroke: var(--carta); stroke-width: 3px; }
 .graf-intervallo { fill-opacity: .14; stroke-width: 1.5; }
 .graf-simbolo { stroke: var(--carta); stroke-width: 1.5; }
+.graf-serie .graf-simbolo.graf-incerto { fill: var(--carta); stroke-width: 2.5; }
 .graf-serie-0 .graf-simbolo, .graf-serie-0 .graf-intervallo { fill: var(--accento); stroke: var(--accento); }
 .graf-serie-1 .graf-simbolo, .graf-serie-1 .graf-intervallo { fill: var(--ko); stroke: var(--ko); }
 .graf-serie-2 .graf-simbolo, .graf-serie-2 .graf-intervallo { fill: var(--ok); stroke: var(--ok); }
 .graf-serie-3 .graf-simbolo, .graf-serie-3 .graf-intervallo { fill: var(--stampo-scuro); stroke: var(--stampo-scuro); }
-.graf-serie .graf-simbolo { stroke: var(--carta); }
+.graf-serie .graf-simbolo:not(.graf-incerto) { stroke: var(--carta); }
 @media (max-width: 560px) {
   .conf-scelta, .conf-risultato, .conf-grafico { padding: .8rem; }
   .conf-tabella { font-size: .88rem; }

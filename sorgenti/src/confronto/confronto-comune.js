@@ -106,9 +106,10 @@
       el('label', { 'for': 'conf-filtro', testo: dati.testi.etichettaFiltro }), filtro, gruppi, conteggio, svuota, annuncio]);
     var urlStampa = el('p', { classe: 'conf-url-stampa' });
     var avvisi = el('div', { classe: 'conf-avvisi' });
+    var titoloTabella = el('h2', { id: 'conf-t-tabella', tabindex: '-1', testo: 'Tabella di confronto' });
     var regione = el('div', { classe: 'conf-tabella-scorri', tabindex: '0', role: 'region', 'aria-labelledby': 'conf-t-tabella' });
     var risultato = el('section', { classe: 'conf-risultato', 'aria-labelledby': 'conf-t-tabella' }, [
-      el('h2', { id: 'conf-t-tabella', testo: 'Tabella di confronto' }), urlStampa,
+      titoloTabella, urlStampa,
       el('div', { classe: 'conf-azioni' }, [opzioni, el('p', { classe: 'conf-bottoni' }, [csv, ' ', stampa, ' ', copia])]),
       avvisi, regione]);
     radice.appendChild(scelta);
@@ -149,7 +150,13 @@
       scelte.forEach(function (s) {
         var a = el('a', { href: perSlug[s].url, testo: perSlug[s].nome });
         var togli = el('button', { type: 'button', classe: 'conf-togli', 'aria-label': 'Togli ' + perSlug[s].nome + ' dal confronto', testo: '×' });
-        togli.addEventListener('click', function () { scelte = scelte.filter(function (x) { return x !== s; }); aggiorna(true); annuncio.textContent = 'Tolto: ' + perSlug[s].nome + '.'; });
+        togli.addEventListener('click', function () {
+          var i = scelte.indexOf(s);
+          scelte = scelte.filter(function (x) { return x !== s; }); aggiorna(true); annuncio.textContent = 'Tolto: ' + perSlug[s].nome + '.';
+          // il pulsante non esiste più: il focus va sul «×» che ne ha preso il posto, o sul titolo della tabella
+          var resti = regione.querySelectorAll('.conf-togli');
+          (resti[Math.min(i, resti.length - 1)] || titoloTabella).focus();
+        });
         testa.appendChild(el('th', { scope: 'col' }, [a, perSlug[s].sigla ? el('span', { classe: 'conf-sigla', testo: ' ' + perSlug[s].sigla }) : null, perSlug[s].sottotitolo ? el('span', { classe: 'conf-sottotitolo', testo: perSlug[s].sottotitolo }) : null, togli]));
       });
       t.appendChild(el('thead', null, [testa]));
