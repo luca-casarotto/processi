@@ -2,8 +2,8 @@
 .confronto { margin-top: 1rem; min-height: 100vh; } /* spazio riservato: il piede non salta quando il comparatore si carica */
 .confronto [hidden] { display: none !important; }
 .conf-perche { color: var(--testo-2); max-width: 80ch; }
-.conf-scelta, .conf-risultato, .conf-grafico { background: var(--carta); border: 1px solid var(--bordo); border-radius: var(--raggio); padding: 1.1rem; margin: 1.2rem 0; }
-.conf-scelta h2, .conf-risultato h2, .conf-grafico h2 { margin-top: 0; }
+.conf-scelta, .conf-risultato { background: var(--carta); border: 1px solid var(--bordo); border-radius: var(--raggio); padding: 1.1rem; margin: 1.2rem 0; }
+.conf-scelta h2, .conf-risultato h2 { margin-top: 0; }
 .conf-scelta label[for="conf-filtro"] { display: block; font-weight: 600; margin: .6rem 0 .2rem; }
 #conf-filtro { width: min(100%, 24rem); padding: .45rem .6rem; border: 1px solid var(--testo-2); border-radius: 6px; font: inherit; }
 .conf-gruppi { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .4rem .8rem; margin: .8rem 0; }
@@ -37,46 +37,27 @@
 .conf-riga-diversa > th, .conf-riga-diversa > td { box-shadow: inset 4px 0 0 var(--accento); }
 .conf-riga-diversa > td { box-shadow: none; background: color-mix(in srgb, var(--accento) 6%, var(--carta)); }
 .conf-valore + .conf-valore { border-top: 1px dashed var(--bordo); margin-top: .35rem; padding-top: .35rem; }
-.conf-classe, .conf-escluso { display: inline-block; font-size: .78em; color: var(--testo-2); border: 1px solid var(--bordo); border-radius: 999px; padding: 0 .45rem; margin: .15rem .25rem 0 0; }
+.conf-classe { display: inline-block; font-size: .78em; color: var(--testo-2); border: 1px solid var(--bordo); border-radius: 999px; padding: 0 .45rem; margin: .15rem .25rem 0 0; }
 .conf-valore .nota-valore { display: block; font-size: .85em; color: var(--testo-2); }
 .conf-valore .pag { font-size: .9em; color: var(--testo-2); }
 .conf-valore .nota-ocr { display: block; font-size: .85em; color: var(--testo-2); }
 .conf-np { color: var(--testo-2); font-style: italic; font-size: .88em; }
 .conf-nota-righe { font-size: .85rem; color: var(--testo-2); padding: 0 .6rem; }
 .conf-vuoto { padding: 1rem; }
-.graf-scelte { display: flex; flex-wrap: wrap; gap: .4rem .8rem; align-items: center; }
-.graf-scelte select { font: inherit; padding: .3rem; max-width: 100%; }
-.graf-msg { color: var(--testo-2); }
-.graf-figura { margin: .5rem 0 0; }
-.graf-svg { width: 100%; max-width: 760px; height: auto; display: block; }
-.graf-griglia { stroke: var(--bordo); stroke-width: 1; }
-.graf-cornice { fill: none; stroke: var(--testo-2); }
-.graf-tacca { font-size: 12px; fill: var(--testo-2); }
-.graf-asse { font-size: 13px; font-weight: 600; fill: var(--testo); }
-.graf-etichetta { font-size: 13px; font-weight: 600; fill: var(--testo); paint-order: stroke; stroke: var(--carta); stroke-width: 3px; }
-.graf-intervallo { fill-opacity: .14; stroke-width: 1.5; }
-.graf-simbolo { stroke: var(--carta); stroke-width: 1.5; }
-.graf-serie .graf-simbolo.graf-incerto { fill: var(--carta); stroke-width: 2.5; }
-.graf-serie-0 .graf-simbolo, .graf-serie-0 .graf-intervallo { fill: var(--accento); stroke: var(--accento); }
-.graf-serie-1 .graf-simbolo, .graf-serie-1 .graf-intervallo { fill: var(--ko); stroke: var(--ko); }
-.graf-serie-2 .graf-simbolo, .graf-serie-2 .graf-intervallo { fill: var(--ok); stroke: var(--ok); }
-.graf-serie-3 .graf-simbolo, .graf-serie-3 .graf-intervallo { fill: var(--stampo-scuro); stroke: var(--stampo-scuro); }
-.graf-serie .graf-simbolo:not(.graf-incerto) { stroke: var(--carta); }
 @media (max-width: 560px) {
-  .conf-scelta, .conf-risultato, .conf-grafico { padding: .8rem; }
+  .conf-scelta, .conf-risultato { padding: .8rem; }
   .conf-tabella { font-size: .88rem; }
   .conf-tabella tbody th { min-width: 7.5rem; }
 }
 @media print {
   @page { size: A4; margin: 14mm 12mm; }
-  .conf-scelta, .conf-azioni, .conf-togli, .graf-scelte, .salta, .nav-principale, .prec-succ { display: none !important; }
+  .conf-scelta, .conf-azioni, .conf-togli, .salta, .nav-principale, .prec-succ { display: none !important; }
   .conf-url-stampa { display: block; font-size: 9pt; word-break: break-all; }
-  .conf-risultato, .conf-grafico { border: 0; padding: 0; }
+  .conf-risultato { border: 0; padding: 0; }
   .conf-tabella-scorri { overflow: visible; max-height: none; border: 0; }
   .conf-tabella { min-width: 0; font-size: 8.5pt; }
   .conf-tabella thead th, .conf-tabella tbody th { position: static; }
   .conf-tabella tr { break-inside: avoid; }
-  .conf-grafico { break-before: page; }
 }
 /* Pulsante nelle schede */
 .conf-pulsante { display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: center; margin: .6rem 0 1rem; }
