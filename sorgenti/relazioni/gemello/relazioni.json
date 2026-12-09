@@ -4,22 +4,1601 @@
  "aggiornato": "2026-12-09",
  "descrizione": "Relazioni materiali–processi documentate dalle fonti di questo sito (Lefteri 2014). Questo file è la fonte autorevole per queste relazioni; il sito gemello ne tiene una copia in relazioni/gemello/.",
  "copertura": {
-  "stato": "prototipo",
+  "stato": "lettura completa",
   "materiali": [
-   "abs",
-   "pp",
-   "pc",
-   "pmma",
-   "alluminio",
-   "acciaio-inox",
+   "cedro-rosso",
+   "pino",
+   "douglas",
+   "pioppo",
+   "tasso",
+   "tiglio",
+   "quercia",
    "faggio",
-   "vetro-sodocalcico",
+   "acero",
+   "teak",
+   "noce",
+   "betulla",
+   "frassino",
+   "pioppo-tremolo",
+   "salice",
+   "bosso",
+   "balsa",
+   "hickory",
+   "fibra-cocco",
+   "corteccia",
+   "crine",
+   "cellulosa",
+   "seta",
+   "cellulosa-batterica",
+   "cuoio",
+   "pelle-pesce",
+   "squame",
+   "alghe",
+   "proteine",
+   "sughero",
+   "bambu",
+   "rattan",
+   "canapa",
+   "paglia",
+   "fibre-carota",
+   "micelio",
+   "canna-zucchero",
+   "buccia-arancia",
+   "pla",
+   "olio-ricino",
+   "lattice",
+   "abs",
+   "asa",
+   "acetato-cellulosa",
+   "eva",
+   "ionomeri",
+   "lcp",
+   "melammina",
+   "pa",
+   "pbt",
+   "pc",
+   "peek",
+   "fenolica",
+   "pcl",
+   "pom",
+   "ppsu",
+   "ps",
+   "ptfe",
+   "silicone",
+   "smma",
+   "tpe",
+   "urea-formaldeide",
+   "epp",
+   "eps",
+   "pe",
+   "pet",
+   "pmma",
+   "pp",
+   "pur",
+   "pva",
+   "pvc",
+   "oro",
+   "argento",
+   "platino",
+   "ottone-bronzo",
+   "rame",
+   "cromo",
+   "peltro",
+   "alluminio",
+   "magnesio",
+   "tungsteno",
+   "stagno",
+   "titanio",
+   "neodimio",
+   "nichel",
+   "zinco",
+   "fibra-carbonio",
+   "grafite",
+   "ferro",
+   "molibdeno",
+   "acciaio-inox",
+   "acciaio",
+   "bone-china",
    "porcellana",
-   "titanio"
+   "terraglia",
+   "gres",
+   "terracotta",
+   "cemento",
+   "granito",
+   "marmo",
+   "vetroceramica",
+   "allumina",
+   "carburo-silicio",
+   "carburo-boro",
+   "silice",
+   "nitruro-silicio",
+   "zirconia",
+   "vetro-sodocalcico",
+   "borosilicato",
+   "vetro-piombo",
+   "alluminosilicato",
+   "quarzo-piezo"
   ],
-  "nota": "Prototipo di fase B: solo i 10 materiali elencati. Voci tratte dal campo «Si lavora con…» con corrispondenza già presente nei dati (gemello)."
+  "nota": "Fase B: tutti i 112 materiali. Voci tratte dal campo «Si lavora con…» con corrispondenza già presente nei dati (gemello). Le voci «verificata» hanno un nome che indica lo stesso processo della scheda; le corrispondenze approssimate restano «proposta» o «dubbia»."
  },
  "relazioni": [
+  {
+   "id": "cedro-rosso--lavorazione-cnc--lefteri",
+   "materiale": "cedro-rosso",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "14",
+    "testo": "lavorazione con utensili a mano e a macchina",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione con utensili a mano e a macchina», comprende anche la lavorazione a mano",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pino--lavorazione-cnc--lefteri",
+   "materiale": "pino",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "16",
+    "testo": "lavorazione meccanica",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione meccanica», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pino--giunzioni-legno--lefteri",
+   "materiale": "pino",
+   "processo": "giunzioni-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "16",
+    "testo": "incollaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «incollaggio», l’incollaggio è più generico delle giunzioni del legno descritte nella scheda",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pino--verniciatura-spruzzo--lefteri",
+   "materiale": "pino",
+   "processo": "verniciatura-spruzzo",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "16",
+    "testo": "verniciatura e finitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «verniciatura e finitura», più generico della verniciatura a spruzzo",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "douglas--lavorazione-cnc--lefteri",
+   "materiale": "douglas",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "18, 19",
+    "testo": "lavorazione meccanica",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione meccanica», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "douglas--giunzioni-legno--lefteri",
+   "materiale": "douglas",
+   "processo": "giunzioni-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "18, 19",
+    "testo": "incollaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «incollaggio», l’incollaggio è più generico delle giunzioni del legno descritte nella scheda",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "douglas--laminazione-legno--lefteri",
+   "materiale": "douglas",
+   "processo": "laminazione-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "18, 19",
+    "testo": "compensato",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «compensato», la produzione del compensato è da confrontare con la scheda della laminazione del legno",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pioppo--laminazione-legno--lefteri",
+   "materiale": "pioppo",
+   "processo": "laminazione-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "20, 21",
+    "testo": "sfogliatura in fogli",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «sfogliatura in fogli», la sfogliatura produce i fogli, non è la laminazione",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pioppo--polpa-carta--lefteri",
+   "materiale": "pioppo",
+   "processo": "polpa-carta",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "20, 21",
+    "testo": "polpa per la carta",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «polpa per la carta», polpa per fare la carta, non formatura della polpa",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "tasso--curvatura-vapore--lefteri",
+   "materiale": "tasso",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "22, 23",
+    "testo": "curvatura a vapore",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "tasso--laminazione-legno--lefteri",
+   "materiale": "tasso",
+   "processo": "laminazione-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "22, 23",
+    "testo": "impiallacciatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «impiallacciatura», l’impiallacciatura è da confrontare con la scheda della laminazione del legno",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "tiglio--giunzioni-legno--lefteri",
+   "materiale": "tiglio",
+   "processo": "giunzioni-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "24, 25",
+    "testo": "incollaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «incollaggio», l’incollaggio è più generico delle giunzioni del legno descritte nella scheda",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "quercia--curvatura-vapore--lefteri",
+   "materiale": "quercia",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "26",
+    "testo": "curvatura a vapore",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "quercia--laminazione-legno--lefteri",
+   "materiale": "quercia",
+   "processo": "laminazione-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "26",
+    "testo": "impiallacciatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «impiallacciatura», l’impiallacciatura è da confrontare con la scheda della laminazione del legno",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "faggio--curvatura-vapore--lefteri",
+   "materiale": "faggio",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "28",
+    "testo": "curvatura a vapore",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acero--curvatura-vapore--lefteri",
+   "materiale": "acero",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "30",
+    "testo": "curvatura a vapore",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acero--laminazione-legno--lefteri",
+   "materiale": "acero",
+   "processo": "laminazione-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "30",
+    "testo": "impiallacciatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «impiallacciatura», l’impiallacciatura è da confrontare con la scheda della laminazione del legno",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "teak--curvatura-vapore--lefteri",
+   "materiale": "teak",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "32, 33",
+    "testo": "curvatura a vapore",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "teak--lavorazione-cnc--lefteri",
+   "materiale": "teak",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "32, 33",
+    "testo": "lavorazione meccanica",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione meccanica», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "noce--laminazione-legno--lefteri",
+   "materiale": "noce",
+   "processo": "laminazione-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "34",
+    "testo": "impiallacciatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «impiallacciatura», l’impiallacciatura è da confrontare con la scheda della laminazione del legno",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "noce--curvatura-vapore--lefteri",
+   "materiale": "noce",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "34",
+    "testo": "curvatura a vapore",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "noce--verniciatura-spruzzo--lefteri",
+   "materiale": "noce",
+   "processo": "verniciatura-spruzzo",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "34",
+    "testo": "verniciatura e finitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «verniciatura e finitura», più generico della verniciatura a spruzzo",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "betulla--laminazione-legno--lefteri",
+   "materiale": "betulla",
+   "processo": "laminazione-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "36, 37",
+    "testo": "sfogliatura e compensato",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «sfogliatura e compensato», la sfogliatura produce i fogli, non è la laminazione",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "betulla--curvatura-vapore--lefteri",
+   "materiale": "betulla",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "36, 37",
+    "testo": "curvatura a vapore",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "frassino--curvatura-vapore--lefteri",
+   "materiale": "frassino",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "38",
+    "testo": "curvatura a vapore",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "frassino--lavorazione-cnc--lefteri",
+   "materiale": "frassino",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "38",
+    "testo": "lavorazione meccanica e piallatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione meccanica e piallatura», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pioppo-tremolo--taglio-getto-acqua--lefteri",
+   "materiale": "pioppo-tremolo",
+   "processo": "taglio-getto-acqua",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "40",
+    "testo": "getto d’acqua ad alta pressione (Textile Wood)",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pioppo-tremolo--lavorazione-cnc--lefteri",
+   "materiale": "pioppo-tremolo",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "40",
+    "testo": "lavorazione meccanica",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione meccanica», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "salice--tessitura--lefteri",
+   "materiale": "salice",
+   "processo": "tessitura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "42, 43",
+    "testo": "intreccio del vimini",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "salice--laminazione-legno--lefteri",
+   "materiale": "salice",
+   "processo": "laminazione-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "42, 43",
+    "testo": "impiallacciatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «impiallacciatura», l’impiallacciatura è da confrontare con la scheda della laminazione del legno",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "balsa--giunzioni-legno--lefteri",
+   "materiale": "balsa",
+   "processo": "giunzioni-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "46, 47",
+    "testo": "incollaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «incollaggio», l’incollaggio è più generico delle giunzioni del legno descritte nella scheda",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "balsa--laminazione-compositi--lefteri",
+   "materiale": "balsa",
+   "processo": "laminazione-compositi",
+   "ruolo": "componente",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "46, 47",
+    "testo": "anima di pannelli sandwich",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «anima di pannelli sandwich», il Lefteri indica l’uso come anima, non il processo di laminazione",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "hickory--curvatura-vapore--lefteri",
+   "materiale": "hickory",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "48",
+    "testo": "curvatura a vapore",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "hickory--verniciatura-spruzzo--lefteri",
+   "materiale": "hickory",
+   "processo": "verniciatura-spruzzo",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "48",
+    "testo": "verniciatura e finitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «verniciatura e finitura», più generico della verniciatura a spruzzo",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "fibra-cocco--stampaggio-compressione--lefteri",
+   "materiale": "fibra-cocco",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "50, 51",
+    "testo": "pressatura in forme 3D",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «pressatura in forme 3D», più generico dello stampaggio a compressione",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "fibra-cocco--fustellatura--lefteri",
+   "materiale": "fibra-cocco",
+   "processo": "fustellatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "50, 51",
+    "testo": "fustellatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "fibra-cocco--imbottitura--lefteri",
+   "materiale": "fibra-cocco",
+   "processo": "imbottitura",
+   "ruolo": "componente",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "50, 51",
+    "testo": "imbottitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "corteccia--laminazione-compositi--lefteri",
+   "materiale": "corteccia",
+   "processo": "laminazione-compositi",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "52",
+    "testo": "laminazione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «laminazione», non è detto che si tratti di laminazione di compositi",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "crine--fustellatura--lefteri",
+   "materiale": "crine",
+   "processo": "fustellatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "54",
+    "testo": "fustellatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "crine--punzonatura-tranciatura--lefteri",
+   "materiale": "crine",
+   "processo": "punzonatura-tranciatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "54",
+    "testo": "punzonatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "crine--stampaggio-compressione--lefteri",
+   "materiale": "crine",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "54",
+    "testo": "stampaggio a compressione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "cellulosa--polpa-carta--lefteri",
+   "materiale": "cellulosa",
+   "processo": "polpa-carta",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "56",
+    "testo": "polpa di carta",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «polpa di carta», non è detto che si tratti di formatura della polpa",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "cellulosa--stampaggio-compressione--lefteri",
+   "materiale": "cellulosa",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "56",
+    "testo": "pressatura a caldo di fogli impregnati",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «pressatura a caldo di fogli impregnati», da confrontare con lo stampaggio a compressione",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "seta--tessitura--lefteri",
+   "materiale": "seta",
+   "processo": "tessitura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "58",
+    "testo": "tessitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "seta--prototipazione-rapida--lefteri",
+   "materiale": "seta",
+   "processo": "prototipazione-rapida",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "58",
+    "testo": "stampa a getto d’inchiostro 2D e 3D",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «stampa a getto d’inchiostro 2D e 3D», stampa a getto d’inchiostro, non necessariamente le tecniche della scheda",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "seta--taglio-laser--lefteri",
+   "materiale": "seta",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "58",
+    "testo": "microlavorazione laser",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «microlavorazione laser», la microlavorazione è più ampia del taglio",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "cuoio--imbottitura--lefteri",
+   "materiale": "cuoio",
+   "processo": "imbottitura",
+   "ruolo": "componente",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "62, 63",
+    "testo": "cucitura e imbottitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "cuoio--stampaggio-iniezione--lefteri",
+   "materiale": "cuoio",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "co-iniezione insieme a una plastica",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "62, 63",
+    "testo": "co-iniezione con la plastica",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "squame--stampaggio-compressione--lefteri",
+   "materiale": "squame",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "66",
+    "testo": "stampaggio a compressione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "proteine--termoformatura--lefteri",
+   "materiale": "proteine",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "70",
+    "testo": "termoformatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "proteine--stampaggio-compressione--lefteri",
+   "materiale": "proteine",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "70",
+    "testo": "stampaggio a compressione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "proteine--stampaggio-iniezione--lefteri",
+   "materiale": "proteine",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "70",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "proteine--soffiaggio--lefteri",
+   "materiale": "proteine",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "70",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "sughero--lavorazione-cnc--lefteri",
+   "materiale": "sughero",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "72",
+    "testo": "lavorazione meccanica e fresatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione meccanica e fresatura», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "sughero--stampaggio-compressione--lefteri",
+   "materiale": "sughero",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "72",
+    "testo": "formatura simile allo stampaggio a compressione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «formatura simile allo stampaggio a compressione», il Lefteri indica un’analogia («simile»)",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "sughero--tessitura--lefteri",
+   "materiale": "sughero",
+   "processo": "tessitura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "72",
+    "testo": "tessitura in tessuto di sughero",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «tessitura in tessuto di sughero», da confrontare con la scheda della tessitura",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "bambu--tessitura--lefteri",
+   "materiale": "bambu",
+   "processo": "tessitura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "74, 75",
+    "testo": "spacco in strisce e intreccio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "bambu--laminazione-legno--lefteri",
+   "materiale": "bambu",
+   "processo": "laminazione-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "74, 75",
+    "testo": "compensato di bambù",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «compensato di bambù», la produzione del compensato è da confrontare con la scheda della laminazione del legno",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "bambu--strutture-telaio-legno--lefteri",
+   "materiale": "bambu",
+   "processo": "strutture-telaio-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "74, 75",
+    "testo": "strutture a canne",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «strutture a canne», strutture in canne, non telai in legno",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "rattan--tessitura--lefteri",
+   "materiale": "rattan",
+   "processo": "tessitura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "76",
+    "testo": "intreccio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "rattan--curvatura-vapore--lefteri",
+   "materiale": "rattan",
+   "processo": "curvatura-vapore",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "76",
+    "testo": "curvatura delle canne",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «curvatura delle canne», il Lefteri non dice che la curvatura avvenga con il vapore",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "rattan--rettifica-levigatura--lefteri",
+   "materiale": "rattan",
+   "processo": "rettifica-levigatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "76",
+    "testo": "lucidatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lucidatura», la lucidatura è da confrontare con rettifica e levigatura",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "canapa--tessitura--lefteri",
+   "materiale": "canapa",
+   "processo": "tessitura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "78, 79",
+    "testo": "tessitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "canapa--laminazione-compositi--lefteri",
+   "materiale": "canapa",
+   "processo": "laminazione-compositi",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "78, 79",
+    "testo": "compositi a fibre vegetali",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «compositi a fibre vegetali», indica un tipo di prodotto, non il processo",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "paglia--lavorazione-cnc--lefteri",
+   "materiale": "paglia",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "80",
+    "testo": "lavorazione meccanica",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione meccanica», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "paglia--giunzioni-legno--lefteri",
+   "materiale": "paglia",
+   "processo": "giunzioni-legno",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "80",
+    "testo": "giunzioni e mobili",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «giunzioni e mobili», espressione generica",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "fibre-carota--laminazione-compositi--lefteri",
+   "materiale": "fibre-carota",
+   "processo": "laminazione-compositi",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "83",
+    "testo": "formatura sotto vuoto e trasferimento di resina; laminati in fogli",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «formatura sotto vuoto e trasferimento di resina», tecniche di formatura dei compositi da confrontare con la scheda",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "canna-zucchero--stampaggio-compressione--lefteri",
+   "materiale": "canna-zucchero",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "86, 87",
+    "testo": "stampaggio a compressione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "canna-zucchero--polpa-carta--lefteri",
+   "materiale": "canna-zucchero",
+   "processo": "polpa-carta",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "86, 87",
+    "testo": "polpa di bagassa",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «polpa di bagassa», non è detto che si tratti di formatura della polpa",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "buccia-arancia--stampaggio-compressione--lefteri",
+   "materiale": "buccia-arancia",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "88",
+    "testo": "stampaggio a compressione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "buccia-arancia--taglio-laser--lefteri",
+   "materiale": "buccia-arancia",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "88",
+    "testo": "taglio laser delle lastre",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "buccia-arancia--lavorazione-cnc--lefteri",
+   "materiale": "buccia-arancia",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "88",
+    "testo": "lavorazione con macchine per il legno",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione con macchine per il legno», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "buccia-arancia--prototipazione-rapida--lefteri",
+   "materiale": "buccia-arancia",
+   "processo": "prototipazione-rapida",
+   "ruolo": "pezzo",
+   "qualifica": "speciale",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "88",
+    "testo": "stampa 3D (allo studio)",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pla--stampaggio-iniezione--lefteri",
+   "materiale": "pla",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "90, 91",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pla--termoformatura--lefteri",
+   "materiale": "pla",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "90, 91",
+    "testo": "termoformatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pla--soffiaggio--lefteri",
+   "materiale": "pla",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "90, 91",
+    "testo": "soffiaggio di bottiglie",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "olio-ricino--stampaggio-iniezione--lefteri",
+   "materiale": "olio-ricino",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "92",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "olio-ricino--soffiaggio--lefteri",
+   "materiale": "olio-ricino",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "92",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "olio-ricino--stampaggio-rotazionale--lefteri",
+   "materiale": "olio-ricino",
+   "processo": "stampaggio-rotazionale",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "92",
+    "testo": "stampaggio rotazionale",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "olio-ricino--tessitura--lefteri",
+   "materiale": "olio-ricino",
+   "processo": "tessitura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "92",
+    "testo": "estrusione di fibre",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "dubbia",
+    "nota": "corrispondenza approssimata: il Lefteri dice «estrusione di fibre», l’estrusione di fibre non è tessitura: probabile corrispondenza errata nei dati",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "lattice--stampaggio-immersione--lefteri",
+   "materiale": "lattice",
+   "processo": "stampaggio-immersione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "94",
+    "testo": "stampaggio per immersione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "lattice--colata-sottovuoto--lefteri",
+   "materiale": "lattice",
+   "processo": "colata-sottovuoto",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "94",
+    "testo": "colata in stampo",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «colata in stampo», più generico: non dice che la colata avvenga sotto vuoto",
+    "data": "2026-12-09"
+   }
+  },
   {
    "id": "abs--stampaggio-iniezione--lefteri",
    "materiale": "abs",
@@ -71,6 +1650,926 @@
    "verifica": {
     "stato": "verificata",
     "nota": "«rivestimento galvanico» è sinonimo di galvanostegia; il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "asa--stampaggio-iniezione--lefteri",
+   "materiale": "asa",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "100",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acetato-cellulosa--stampaggio-iniezione--lefteri",
+   "materiale": "acetato-cellulosa",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "102",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acetato-cellulosa--lavorazione-cnc--lefteri",
+   "materiale": "acetato-cellulosa",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "102",
+    "testo": "lavorazione a macchina da blocco",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione a macchina da blocco», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "eva--stampaggio-iniezione--lefteri",
+   "materiale": "eva",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "104",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "eva--soffiaggio--lefteri",
+   "materiale": "eva",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "104",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "eva--termoformatura--lefteri",
+   "materiale": "eva",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "104",
+    "testo": "termoformatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "eva--saldatura-ultrasuoni--lefteri",
+   "materiale": "eva",
+   "processo": "saldatura-ultrasuoni",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "104",
+    "testo": "saldatura a ultrasuoni",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "eva--saldatura-piastra-calda--lefteri",
+   "materiale": "eva",
+   "processo": "saldatura-piastra-calda",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "104",
+    "testo": "saldatura a piastra calda",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ionomeri--stampaggio-iniezione--lefteri",
+   "materiale": "ionomeri",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "106",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ionomeri--termoformatura--lefteri",
+   "materiale": "ionomeri",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "106",
+    "testo": "termoformatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ionomeri--verniciatura-polvere--lefteri",
+   "materiale": "ionomeri",
+   "processo": "verniciatura-polvere",
+   "ruolo": "deposito",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "106",
+    "testo": "verniciatura a polvere",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "lcp--stampaggio-iniezione--lefteri",
+   "materiale": "lcp",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "108",
+    "testo": "stampaggio a iniezione in sezioni sottili",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "melammina--stampaggio-iniezione--lefteri",
+   "materiale": "melammina",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "110",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "melammina--stampaggio-compressione--lefteri",
+   "materiale": "melammina",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "110",
+    "testo": "stampaggio a compressione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pa--stampaggio-iniezione--lefteri",
+   "materiale": "pa",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "112",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pbt--stampaggio-iniezione--lefteri",
+   "materiale": "pbt",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "114",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pbt--soffiaggio--lefteri",
+   "materiale": "pbt",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "114",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pbt--galvanostegia--lefteri",
+   "materiale": "pbt",
+   "processo": "galvanostegia",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "114",
+    "testo": "rivestimento galvanico",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "«rivestimento galvanico» è sinonimo di galvanostegia; il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pc--stampaggio-iniezione--lefteri",
+   "materiale": "pc",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "116",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pc--soffiaggio--lefteri",
+   "materiale": "pc",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "116",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "peek--stampaggio-iniezione--lefteri",
+   "materiale": "peek",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "118",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "fenolica--stampaggio-compressione--lefteri",
+   "materiale": "fenolica",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "120",
+    "testo": "stampaggio a compressione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "fenolica--lavorazione-cnc--lefteri",
+   "materiale": "fenolica",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "120",
+    "testo": "lavorazione a macchina e intaglio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione a macchina e intaglio», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pcl--stampaggio-iniezione--lefteri",
+   "materiale": "pcl",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "122",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pcl--lavorazione-cnc--lefteri",
+   "materiale": "pcl",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "122",
+    "testo": "lavorazione a macchina",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione a macchina», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pom--stampaggio-iniezione--lefteri",
+   "materiale": "pom",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "124",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ppsu--stampaggio-iniezione--lefteri",
+   "materiale": "ppsu",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "126",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ppsu--termoformatura--lefteri",
+   "materiale": "ppsu",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "126",
+    "testo": "termoformatura delle lastre",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ps--stampaggio-iniezione--lefteri",
+   "materiale": "ps",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "128",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ps--termoformatura--lefteri",
+   "materiale": "ps",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "128",
+    "testo": "termoformatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ptfe--verniciatura-spruzzo--lefteri",
+   "materiale": "ptfe",
+   "processo": "verniciatura-spruzzo",
+   "ruolo": "deposito",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "130",
+    "testo": "rivestimento a spruzzo",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ptfe--stampaggio-compressione--lefteri",
+   "materiale": "ptfe",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "130",
+    "testo": "stampaggio a compressione della polvere",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "silicone--stampaggio-iniezione--lefteri",
+   "materiale": "silicone",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "132",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "silicone--soffiaggio--lefteri",
+   "materiale": "silicone",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "132",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "silicone--stampaggio-rotazionale--lefteri",
+   "materiale": "silicone",
+   "processo": "stampaggio-rotazionale",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "132",
+    "testo": "stampaggio rotazionale",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "silicone--serigrafia--lefteri",
+   "materiale": "silicone",
+   "processo": "serigrafia",
+   "ruolo": "deposito",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "132",
+    "testo": "stampa di inchiostri",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "dubbia",
+    "nota": "corrispondenza approssimata: il Lefteri dice «stampa di inchiostri», più generico della serigrafia; il silicone potrebbe essere l’inchiostro stesso",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "smma--stampaggio-iniezione--lefteri",
+   "materiale": "smma",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "134",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "smma--soffiaggio--lefteri",
+   "materiale": "smma",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "134",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "smma--saldatura-piastra-calda--lefteri",
+   "materiale": "smma",
+   "processo": "saldatura-piastra-calda",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "134",
+    "testo": "saldatura a piastra calda",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "smma--saldatura-ultrasuoni--lefteri",
+   "materiale": "smma",
+   "processo": "saldatura-ultrasuoni",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "134",
+    "testo": "saldatura a ultrasuoni",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "tpe--stampaggio-iniezione--lefteri",
+   "materiale": "tpe",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "stampaggio a due componenti",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "136",
+    "testo": "stampaggio a iniezione a due componenti",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "tpe--soffiaggio--lefteri",
+   "materiale": "tpe",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "136",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "tpe--termoformatura--lefteri",
+   "materiale": "tpe",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "136",
+    "testo": "termoformatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "urea-formaldeide--stampaggio-compressione--lefteri",
+   "materiale": "urea-formaldeide",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "138, 139",
+    "testo": "stampaggio a compressione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "urea-formaldeide--stampaggio-iniezione--lefteri",
+   "materiale": "urea-formaldeide",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "con cariche",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "138, 139",
+    "testo": "stampaggio a iniezione con cariche",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "eps--termoformatura--lefteri",
+   "materiale": "eps",
+   "processo": "termoformatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "142",
+    "testo": "estrusione e termoformatura in vaschette",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pe--stampaggio-rotazionale--lefteri",
+   "materiale": "pe",
+   "processo": "stampaggio-rotazionale",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "144",
+    "testo": "stampaggio rotazionale",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pe--soffiaggio--lefteri",
+   "materiale": "pe",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "144",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pet--stampaggio-iniezione--lefteri",
+   "materiale": "pet",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "146",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pet--soffiaggio--lefteri",
+   "materiale": "pet",
+   "processo": "soffiaggio",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "146",
+    "testo": "soffiaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pmma--stampaggio-iniezione--lefteri",
+   "materiale": "pmma",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "148",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
     "data": "2026-12-09"
    }
   },
@@ -129,14 +2628,32 @@
    }
   },
   {
-   "id": "pc--stampaggio-iniezione--lefteri",
-   "materiale": "pc",
+   "id": "pur--rim--lefteri",
+   "materiale": "pur",
+   "processo": "rim",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "152",
+    "testo": "stampaggio a iniezione con reazione (schiume termoindurenti)",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pur--stampaggio-iniezione--lefteri",
+   "materiale": "pur",
    "processo": "stampaggio-iniezione",
    "ruolo": "pezzo",
    "qualifica": "nessuna",
    "fonte": {
     "libro": "lefteri",
-    "pagina": "116",
+    "pagina": "152",
     "testo": "stampaggio a iniezione",
     "campo": "siLavoraCon"
    },
@@ -147,14 +2664,86 @@
    }
   },
   {
-   "id": "pc--soffiaggio--lefteri",
-   "materiale": "pc",
+   "id": "pur--stampaggio-compressione--lefteri",
+   "materiale": "pur",
+   "processo": "stampaggio-compressione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "152",
+    "testo": "stampaggio a compressione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pva--stampaggio-iniezione--lefteri",
+   "materiale": "pva",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "154",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pvc--stampaggio-rotazionale--lefteri",
+   "materiale": "pvc",
+   "processo": "stampaggio-rotazionale",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "156",
+    "testo": "stampaggio rotazionale",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pvc--stampaggio-iniezione--lefteri",
+   "materiale": "pvc",
+   "processo": "stampaggio-iniezione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "156",
+    "testo": "stampaggio a iniezione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pvc--soffiaggio--lefteri",
+   "materiale": "pvc",
    "processo": "soffiaggio",
    "ruolo": "pezzo",
    "qualifica": "nessuna",
    "fonte": {
     "libro": "lefteri",
-    "pagina": "116",
+    "pagina": "156",
     "testo": "soffiaggio",
     "campo": "siLavoraCon"
    },
@@ -165,15 +2754,447 @@
    }
   },
   {
-   "id": "pmma--stampaggio-iniezione--lefteri",
-   "materiale": "pmma",
-   "processo": "stampaggio-iniezione",
+   "id": "pvc--stampaggio-immersione--lefteri",
+   "materiale": "pvc",
+   "processo": "stampaggio-immersione",
    "ruolo": "pezzo",
    "qualifica": "nessuna",
    "fonte": {
     "libro": "lefteri",
-    "pagina": "148",
-    "testo": "stampaggio a iniezione",
+    "pagina": "156",
+    "testo": "stampaggio per immersione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "pvc--saldatura-ultrasuoni--lefteri",
+   "materiale": "pvc",
+   "processo": "saldatura-ultrasuoni",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "156",
+    "testo": "saldatura a ultrasuoni",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "oro--galvanostegia--lefteri",
+   "materiale": "oro",
+   "processo": "galvanostegia",
+   "ruolo": "deposito",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "160",
+    "testo": "elettrodeposizione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "«elettrodeposizione» è sinonimo di galvanostegia; il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "argento--microfusione--lefteri",
+   "materiale": "argento",
+   "processo": "microfusione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "162",
+    "testo": "fusione a cera persa",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "«fusione a cera persa» è sinonimo di microfusione; il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ottone-bronzo--fusione-sabbia--lefteri",
+   "materiale": "ottone-bronzo",
+   "processo": "fusione-sabbia",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "166",
+    "testo": "fusione in sabbia",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ottone-bronzo--pressofusione--lefteri",
+   "materiale": "ottone-bronzo",
+   "processo": "pressofusione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "166",
+    "testo": "pressofusione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ottone-bronzo--forgiatura--lefteri",
+   "materiale": "ottone-bronzo",
+   "processo": "forgiatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "166",
+    "testo": "forgiatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ottone-bronzo--elettroformatura--lefteri",
+   "materiale": "ottone-bronzo",
+   "processo": "elettroformatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "166",
+    "testo": "elettroformatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ottone-bronzo--punzonatura-tranciatura--lefteri",
+   "materiale": "ottone-bronzo",
+   "processo": "punzonatura-tranciatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "166",
+    "testo": "tranciatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ottone-bronzo--stampaggio-lamiera--lefteri",
+   "materiale": "ottone-bronzo",
+   "processo": "stampaggio-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "166",
+    "testo": "stampaggio della lamiera",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ottone-bronzo--lavorazione-cnc--lefteri",
+   "materiale": "ottone-bronzo",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "166",
+    "testo": "lavorazione alle macchine utensili",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione alle macchine utensili», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ottone-bronzo--tornitura-lastra--lefteri",
+   "materiale": "ottone-bronzo",
+   "processo": "tornitura-lastra",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "166",
+    "testo": "tornitura in lastra",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "ottone-bronzo--brasatura--lefteri",
+   "materiale": "ottone-bronzo",
+   "processo": "brasatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "166",
+    "testo": "brasatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "rame--fusione-sabbia--lefteri",
+   "materiale": "rame",
+   "processo": "fusione-sabbia",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "168",
+    "testo": "fusione in sabbia",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "rame--pressofusione--lefteri",
+   "materiale": "rame",
+   "processo": "pressofusione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "168",
+    "testo": "pressofusione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "rame--forgiatura--lefteri",
+   "materiale": "rame",
+   "processo": "forgiatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "168",
+    "testo": "forgiatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "rame--galvanostegia--lefteri",
+   "materiale": "rame",
+   "processo": "galvanostegia",
+   "ruolo": "deposito",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "168",
+    "testo": "elettrodeposizione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "«elettrodeposizione» è sinonimo di galvanostegia; il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "rame--punzonatura-tranciatura--lefteri",
+   "materiale": "rame",
+   "processo": "punzonatura-tranciatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "168",
+    "testo": "tranciatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "rame--stampaggio-lamiera--lefteri",
+   "materiale": "rame",
+   "processo": "stampaggio-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "168",
+    "testo": "stampaggio della lamiera",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "rame--lavorazione-cnc--lefteri",
+   "materiale": "rame",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "168",
+    "testo": "lavorazione alle macchine utensili",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione alle macchine utensili», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "cromo--galvanostegia--lefteri",
+   "materiale": "cromo",
+   "processo": "galvanostegia",
+   "ruolo": "deposito",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "170",
+    "testo": "cromatura per elettrodeposizione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "la cromatura è una galvanostegia; il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "peltro--fusione-sabbia--lefteri",
+   "materiale": "peltro",
+   "processo": "fusione-sabbia",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "172",
+    "testo": "fusione in sabbia",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "peltro--fusione-centrifuga--lefteri",
+   "materiale": "peltro",
+   "processo": "fusione-centrifuga",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "172",
+    "testo": "fusione centrifuga",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "peltro--tornitura-lastra--lefteri",
+   "materiale": "peltro",
+   "processo": "tornitura-lastra",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "172",
+    "testo": "tornitura in lastra",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "peltro--stampaggio-lamiera--lefteri",
+   "materiale": "peltro",
+   "processo": "stampaggio-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "172",
+    "testo": "stampaggio della lamiera",
     "campo": "siLavoraCon"
    },
    "verifica": {
@@ -196,7 +3217,421 @@
    },
    "verifica": {
     "stato": "proposta",
-    "nota": "corrispondenza approssimata: Lefteri dice «lavorazione alle macchine utensili», più generico della lavorazione CNC",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione alle macchine utensili», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "magnesio--microfusione--lefteri",
+   "materiale": "magnesio",
+   "processo": "microfusione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "176",
+    "testo": "microfusione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "magnesio--pressofusione--lefteri",
+   "materiale": "magnesio",
+   "processo": "pressofusione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "176",
+    "testo": "pressofusione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "magnesio--anodizzazione--lefteri",
+   "materiale": "magnesio",
+   "processo": "anodizzazione",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "176",
+    "testo": "anodizzazione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "tungsteno--lavorazione-cnc--lefteri",
+   "materiale": "tungsteno",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "178",
+    "testo": "lavorazione alle macchine utensili",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione alle macchine utensili», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "stagno--stampaggio-lamiera--lefteri",
+   "materiale": "stagno",
+   "processo": "stampaggio-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "180",
+    "testo": "stampaggio della lamiera",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "stagno--punzonatura-tranciatura--lefteri",
+   "materiale": "stagno",
+   "processo": "punzonatura-tranciatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "180",
+    "testo": "punzonatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "stagno--taglio-laser--lefteri",
+   "materiale": "stagno",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "180",
+    "testo": "taglio laser",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "nichel--stampaggio-lamiera--lefteri",
+   "materiale": "nichel",
+   "processo": "stampaggio-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "186",
+    "testo": "stampaggio della lamiera",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "nichel--forgiatura--lefteri",
+   "materiale": "nichel",
+   "processo": "forgiatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "186",
+    "testo": "forgiatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "zinco--pressofusione--lefteri",
+   "materiale": "zinco",
+   "processo": "pressofusione",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "188",
+    "testo": "pressofusione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "zinco--fusione-centrifuga--lefteri",
+   "materiale": "zinco",
+   "processo": "fusione-centrifuga",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "188",
+    "testo": "fusione centrifuga",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "zinco--galvanostegia--lefteri",
+   "materiale": "zinco",
+   "processo": "galvanostegia",
+   "ruolo": "deposito",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "188",
+    "testo": "elettrodeposizione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "«elettrodeposizione» è sinonimo di galvanostegia; il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "zinco--verniciatura-spruzzo--lefteri",
+   "materiale": "zinco",
+   "processo": "verniciatura-spruzzo",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "188",
+    "testo": "verniciatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «verniciatura», più generico della verniciatura a spruzzo",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "zinco--anodizzazione--lefteri",
+   "materiale": "zinco",
+   "processo": "anodizzazione",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "188",
+    "testo": "anodizzazione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "fibra-carbonio--tessitura--lefteri",
+   "materiale": "fibra-carbonio",
+   "processo": "tessitura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "190",
+    "testo": "tessitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "fibra-carbonio--avvolgimento-filamenti--lefteri",
+   "materiale": "fibra-carbonio",
+   "processo": "avvolgimento-filamenti",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "190",
+    "testo": "avvolgimento di filamenti",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "molibdeno--piegatura-pressa--lefteri",
+   "materiale": "molibdeno",
+   "processo": "piegatura-pressa",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "196",
+    "testo": "piegatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «piegatura», più generico della piegatura alla pressa",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "molibdeno--punzonatura-tranciatura--lefteri",
+   "materiale": "molibdeno",
+   "processo": "punzonatura-tranciatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "196",
+    "testo": "punzonatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "molibdeno--stampaggio-lamiera--lefteri",
+   "materiale": "molibdeno",
+   "processo": "stampaggio-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "196",
+    "testo": "stampaggio della lamiera",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "molibdeno--imbutitura-profonda--lefteri",
+   "materiale": "molibdeno",
+   "processo": "imbutitura-profonda",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "196",
+    "testo": "imbutitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "nel Lefteri «imbutitura» indica l’imbutitura profonda della scheda; il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "molibdeno--tornitura-lastra--lefteri",
+   "materiale": "molibdeno",
+   "processo": "tornitura-lastra",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "196",
+    "testo": "tornitura in lastra",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "molibdeno--mim--lefteri",
+   "materiale": "molibdeno",
+   "processo": "mim",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "196",
+    "testo": "stampaggio a iniezione di metalli",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "molibdeno--brasatura--lefteri",
+   "materiale": "molibdeno",
+   "processo": "brasatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "196",
+    "testo": "brasatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
     "data": "2026-12-09"
    }
   },
@@ -214,7 +3649,7 @@
    },
    "verifica": {
     "stato": "proposta",
-    "nota": "corrispondenza approssimata: Lefteri dice «piegatura», più generico della piegatura alla pressa",
+    "nota": "corrispondenza approssimata: il Lefteri dice «piegatura», più generico della piegatura alla pressa",
     "data": "2026-12-09"
    }
   },
@@ -255,15 +3690,33 @@
    }
   },
   {
-   "id": "faggio--curvatura-vapore--lefteri",
-   "materiale": "faggio",
-   "processo": "curvatura-vapore",
+   "id": "acciaio--lavorazione-cnc--lefteri",
+   "materiale": "acciaio",
+   "processo": "lavorazione-cnc",
    "ruolo": "pezzo",
    "qualifica": "nessuna",
    "fonte": {
     "libro": "lefteri",
-    "pagina": "28",
-    "testo": "curvatura a vapore",
+    "pagina": "200",
+    "testo": "lavorazione alle macchine utensili",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione alle macchine utensili», più generico della lavorazione CNC",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "acciaio--stampaggio-lamiera--lefteri",
+   "materiale": "acciaio",
+   "processo": "stampaggio-lamiera",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "200",
+    "testo": "stampaggio della lamiera",
     "campo": "siLavoraCon"
    },
    "verifica": {
@@ -273,15 +3726,15 @@
    }
   },
   {
-   "id": "vetro-sodocalcico--soffiatura-vetro--lefteri",
-   "materiale": "vetro-sodocalcico",
-   "processo": "soffiatura-vetro",
+   "id": "bone-china--colaggio-ceramico--lefteri",
+   "materiale": "bone-china",
+   "processo": "colaggio-ceramico",
    "ruolo": "pezzo",
    "qualifica": "nessuna",
    "fonte": {
     "libro": "lefteri",
-    "pagina": "232",
-    "testo": "soffiatura a mano libera o in stampo",
+    "pagina": "202",
+    "testo": "colaggio",
     "campo": "siLavoraCon"
    },
    "verifica": {
@@ -291,15 +3744,15 @@
    }
   },
   {
-   "id": "vetro-sodocalcico--taglio-vetro--lefteri",
-   "materiale": "vetro-sodocalcico",
-   "processo": "taglio-vetro",
+   "id": "bone-china--pressatura-ceramica--lefteri",
+   "materiale": "bone-china",
+   "processo": "pressatura-ceramica",
    "ruolo": "pezzo",
    "qualifica": "nessuna",
    "fonte": {
     "libro": "lefteri",
-    "pagina": "232",
-    "testo": "taglio e incisione a freddo",
+    "pagina": "202",
+    "testo": "pressatura",
     "campo": "siLavoraCon"
    },
    "verifica": {
@@ -354,6 +3807,728 @@
     "libro": "lefteri",
     "pagina": "204",
     "testo": "pressatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "terraglia--colaggio-ceramico--lefteri",
+   "materiale": "terraglia",
+   "processo": "colaggio-ceramico",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "206",
+    "testo": "colaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "terraglia--tornitura-argilla--lefteri",
+   "materiale": "terraglia",
+   "processo": "tornitura-argilla",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "206",
+    "testo": "tornitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "gres--colaggio-ceramico--lefteri",
+   "materiale": "gres",
+   "processo": "colaggio-ceramico",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "208",
+    "testo": "colaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "gres--tornitura-argilla--lefteri",
+   "materiale": "gres",
+   "processo": "tornitura-argilla",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "208",
+    "testo": "tornitura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "gres--pressatura-ceramica--lefteri",
+   "materiale": "gres",
+   "processo": "pressatura-ceramica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "208",
+    "testo": "pressatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "terracotta--colaggio-ceramico--lefteri",
+   "materiale": "terracotta",
+   "processo": "colaggio-ceramico",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "210",
+    "testo": "colaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "terracotta--tornitura-argilla--lefteri",
+   "materiale": "terracotta",
+   "processo": "tornitura-argilla",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "210",
+    "testo": "tornitura al tornio da vasaio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "granito--sabbiatura--lefteri",
+   "materiale": "granito",
+   "processo": "sabbiatura",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "214",
+    "testo": "sabbiatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "granito--lavorazione-cnc--lefteri",
+   "materiale": "granito",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "214",
+    "testo": "taglio CNC",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «taglio CNC», il taglio CNC della pietra può avvenire con utensili diversi da fresatura e tornitura",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "granito--taglio-laser--lefteri",
+   "materiale": "granito",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "214",
+    "testo": "taglio laser",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "granito--taglio-getto-acqua--lefteri",
+   "materiale": "granito",
+   "processo": "taglio-getto-acqua",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "214",
+    "testo": "taglio a getto d’acqua",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "marmo--sabbiatura--lefteri",
+   "materiale": "marmo",
+   "processo": "sabbiatura",
+   "ruolo": "substrato",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "216",
+    "testo": "sabbiatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "marmo--lavorazione-cnc--lefteri",
+   "materiale": "marmo",
+   "processo": "lavorazione-cnc",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "216",
+    "testo": "taglio CNC",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «taglio CNC», il taglio CNC della pietra può avvenire con utensili diversi da fresatura e tornitura",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "marmo--taglio-laser--lefteri",
+   "materiale": "marmo",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "216",
+    "testo": "taglio laser",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "marmo--taglio-getto-acqua--lefteri",
+   "materiale": "marmo",
+   "processo": "taglio-getto-acqua",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "216",
+    "testo": "taglio a getto d’acqua",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "vetroceramica--soffiatura-vetro--lefteri",
+   "materiale": "vetroceramica",
+   "processo": "soffiatura-vetro",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "218",
+    "testo": "soffiatura",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "allumina--pressatura-ceramica--lefteri",
+   "materiale": "allumina",
+   "processo": "pressatura-ceramica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "220",
+    "testo": "pressatura a secco o a umido",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "allumina--rettifica-levigatura--lefteri",
+   "materiale": "allumina",
+   "processo": "rettifica-levigatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "220",
+    "testo": "rettifica con diamante",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "allumina--taglio-laser--lefteri",
+   "materiale": "allumina",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "220",
+    "testo": "taglio laser",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "allumina--brasatura--lefteri",
+   "materiale": "allumina",
+   "processo": "brasatura",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "unione con metalli",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "220",
+    "testo": "brasatura ai metalli",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "carburo-silicio--pressatura-ceramica--lefteri",
+   "materiale": "carburo-silicio",
+   "processo": "pressatura-ceramica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "222",
+    "testo": "pressatura a secco e isostatica",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "carburo-silicio--colaggio-ceramico--lefteri",
+   "materiale": "carburo-silicio",
+   "processo": "colaggio-ceramico",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "222",
+    "testo": "colaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "carburo-silicio--rettifica-levigatura--lefteri",
+   "materiale": "carburo-silicio",
+   "processo": "rettifica-levigatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "222",
+    "testo": "rettifica con mole diamantate",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "carburo-boro--pressatura-ceramica--lefteri",
+   "materiale": "carburo-boro",
+   "processo": "pressatura-ceramica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "224",
+    "testo": "pressatura a secco e isostatica",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "carburo-boro--colaggio-ceramico--lefteri",
+   "materiale": "carburo-boro",
+   "processo": "colaggio-ceramico",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "224",
+    "testo": "colaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "carburo-boro--rettifica-levigatura--lefteri",
+   "materiale": "carburo-boro",
+   "processo": "rettifica-levigatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "224",
+    "testo": "rettifica con mole diamantate",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "silice--colaggio-ceramico--lefteri",
+   "materiale": "silice",
+   "processo": "colaggio-ceramico",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "226",
+    "testo": "colata di fibre di silice in stampo poroso, come nel colaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «colata di fibre di silice in stampo poroso, come nel colaggio», il Lefteri indica un’analogia («come nel colaggio»), non lo stesso processo",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "nitruro-silicio--pressatura-ceramica--lefteri",
+   "materiale": "nitruro-silicio",
+   "processo": "pressatura-ceramica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "228",
+    "testo": "pressatura a secco e isostatica a caldo e a freddo",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "nitruro-silicio--colaggio-ceramico--lefteri",
+   "materiale": "nitruro-silicio",
+   "processo": "colaggio-ceramico",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "228",
+    "testo": "colaggio",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "nitruro-silicio--rettifica-levigatura--lefteri",
+   "materiale": "nitruro-silicio",
+   "processo": "rettifica-levigatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "228",
+    "testo": "rettifica con mole diamantate",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "zirconia--pressatura-ceramica--lefteri",
+   "materiale": "zirconia",
+   "processo": "pressatura-ceramica",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "230",
+    "testo": "pressatura a secco o a umido",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "zirconia--rettifica-levigatura--lefteri",
+   "materiale": "zirconia",
+   "processo": "rettifica-levigatura",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "230",
+    "testo": "rettifica con diamante",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "zirconia--taglio-laser--lefteri",
+   "materiale": "zirconia",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "230",
+    "testo": "taglio laser",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "zirconia--brasatura--lefteri",
+   "materiale": "zirconia",
+   "processo": "brasatura",
+   "ruolo": "pezzo",
+   "qualifica": "condizionata",
+   "condizioni": "unione con metalli",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "230",
+    "testo": "brasatura ai metalli",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "vetro-sodocalcico--soffiatura-vetro--lefteri",
+   "materiale": "vetro-sodocalcico",
+   "processo": "soffiatura-vetro",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "232",
+    "testo": "soffiatura a mano libera o in stampo",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "vetro-sodocalcico--taglio-vetro--lefteri",
+   "materiale": "vetro-sodocalcico",
+   "processo": "taglio-vetro",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "232",
+    "testo": "taglio e incisione a freddo",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "borosilicato--lavorazione-lume--lefteri",
+   "materiale": "borosilicato",
+   "processo": "lavorazione-lume",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "234",
+    "testo": "lavorazione al tornio da tubo di vetro",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "proposta",
+    "nota": "corrispondenza approssimata: il Lefteri dice «lavorazione al tornio da tubo di vetro», il tornio per vetro è da confrontare con la lavorazione a lume",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "vetro-piombo--soffiatura-vetro--lefteri",
+   "materiale": "vetro-piombo",
+   "processo": "soffiatura-vetro",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "236",
+    "testo": "soffiatura a mano",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "vetro-piombo--taglio-vetro--lefteri",
+   "materiale": "vetro-piombo",
+   "processo": "taglio-vetro",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "236",
+    "testo": "taglio e incisione",
+    "campo": "siLavoraCon"
+   },
+   "verifica": {
+    "stato": "verificata",
+    "nota": "il nome del Lefteri indica lo stesso processo della scheda; corrispondenza già presente nei dati originali",
+    "data": "2026-12-09"
+   }
+  },
+  {
+   "id": "alluminosilicato--taglio-laser--lefteri",
+   "materiale": "alluminosilicato",
+   "processo": "taglio-laser",
+   "ruolo": "pezzo",
+   "qualifica": "nessuna",
+   "fonte": {
+    "libro": "lefteri",
+    "pagina": "239",
+    "testo": "taglio laser",
     "campo": "siLavoraCon"
    },
    "verifica": {
