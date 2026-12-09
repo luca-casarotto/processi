@@ -80,7 +80,7 @@ function bloccoSchema(d, mod) {
   return `<div class="schema" id="schema" data-durate="${f.map((x) => x.durata).join(',')}">
   <div class="schema-griglia">
     <div>
-      <div class="vista-3d" data-scena="${d.slug}"${DIFFERITE_3D.has(d.slug) ? ` data-carica="${script3d(d.slug).join(' ')}"` : ''} data-alt="${esc(v.alt)}">
+      <div class="vista-3d" data-scena="${d.slug}" data-carica="${script3d(d.slug).join(' ')}" data-alt="${esc(v.alt)}">
         <div class="tela-cornice"><div class="tela-3d"></div><div class="etichette-3d" aria-hidden="true"></div></div>
         <div class="controlli-3d">
           <button type="button" data-azione="taglio" aria-pressed="true">Spaccato</button>
@@ -189,8 +189,8 @@ function metaCondivisione(slug, titolo, descrizione) {
 const DESCR_INDICE = `Schede illustrate dei ${catalogo.length} processi di formatura, taglio, giunzione e finitura descritti da Thompson, per il corso di laurea triennale in Design (L-4).`;
 const DESCR_CONFRONTO = 'Confronto fra 2 e 4 processi: caratteristiche come nelle schede, con la pagina del libro di Thompson.';
 
-// Fase E, prototipo: schede in cui la vista 3D si scarica solo quando si avvicina allo schermo (app.js).
-const DIFFERITE_3D = new Set(['stampaggio-iniezione']);
+// Vista 3D differita in tutte le schede: la libreria e la scena si scaricano solo quando la vista
+// si avvicina allo schermo (app.js). Senza IntersectionObserver si scaricano subito.
 const script3d = (slug) => ['assets/three.min.js', 'assets/vista3d.js', `assets/scene3d/${slug}.js`];
 
 function pagina(d) {
@@ -201,7 +201,6 @@ function pagina(d) {
     SCHEMA: bloccoSchema(d, mod), VISTA3D: '', COME: bloccoCome(d), SCHEDA: bloccoScheda(d),
     VINCOLI: bloccoVincoli(d, mod), VARIANTI: bloccoVarianti(d, mod), CORRELATI: bloccoCorrelati(d), FONTE: bloccoFonte(d),
     PIEDE: PIEDE,
-    SCRIPT3D: DIFFERITE_3D.has(d.slug) ? '' : script3d(d.slug).map((f) => `<script src="${f}"></script>`).join('\n'),
   };
   {
     const a = d.approfondimento;
@@ -433,9 +432,7 @@ if (obsoleti.length) avvisi.push('file della vecchia assonometria SVG, non più 
 for (const d of pagine) {
   const html = fs.readFileSync(path.join(SITO, d.slug + '.html'), 'utf8');
   if (!/class="schema-svg"/.test(html)) errori.push(d.slug + ': schema 2D mancante');
-  const conScript = DIFFERITE_3D.has(d.slug)
-    ? new RegExp(`data-carica="assets/three\\.min\\.js assets/vista3d\\.js assets/scene3d/${d.slug}\\.js"`).test(html)
-    : /src="assets\/three\.min\.js"/.test(html);
+  const conScript = new RegExp(`data-carica="assets/three\\.min\\.js assets/vista3d\\.js assets/scene3d/${d.slug}\\.js"`).test(html);
   if (!/class="vista-3d"/.test(html) || !conScript) errori.push(d.slug + ': vista 3D mancante');
   if (/<script[^>]+src="(https?:)?\/\//.test(html)) errori.push(d.slug + ': script esterno');
   if (html.indexOf('class="vista-3d"') > html.indexOf('class="schema-svg"')) errori.push(d.slug + ': la vista 3D deve precedere lo schema 2D');
