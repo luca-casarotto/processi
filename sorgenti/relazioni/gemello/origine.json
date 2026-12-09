@@ -2,13 +2,13 @@
  "nota": "Copia locale dei dati del sito gemello, scritta da sincronizza-gemello.js. Non modificare a mano: il gemello è la fonte autorevole.",
  "sito": "materiali",
  "url": "https://luca-casarotto.github.io/materiali/",
- "sincronizzato": "2026-12-09T14:47:23.750Z",
+ "sincronizzato": "2026-12-09T14:51:24.163Z",
  "repository": {
   "ramo": "sviluppo/armonizzazione-2026-12",
-  "commit": "e3c8ddf0f1c457a95997e454c2c77f1496ab823e"
+  "commit": "6816651ac2dddc02bbe736ea7eca62141b7173bb"
  },
  "sha256": {
-  "relazioni.json": "25b07cc79ec01dfbb0ba44bedb3f426c279bbc5abca8dffed66ca7b8a5aa692d",
+  "relazioni.json": "7a22e6f5697fc1291ce029906c54dcdd192cbb8e19fed19a0a06c528d671127d",
   "indice.json": "c0e452a7398eb0a50a298efbab01704c5e65bb9bb6f38bbb1222ab1be7671456",
   "relazioni-comuni.js (gemello)": "84f64e381b1cadb688a5428d26a56ee29c3114d07999032f8c3e91ceb075cfb4"
  },
