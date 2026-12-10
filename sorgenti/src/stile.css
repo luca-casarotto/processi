@@ -262,3 +262,147 @@ main.contenitore { padding-bottom: 2rem; }
 }
 
 .schema-scorri:focus-visible, .tabella-scorri:focus-visible { outline: 3px solid var(--accento); outline-offset: 2px; }
+
+/* ===== Stile ispirato a iuav.it (dicembre 2026), stesso blocco del sito Materiali =====
+   Ispirato al linguaggio di iuav.it: bianco e nero, carattere Standard a peso unico,
+   titoli grandi e leggeri, angoli vivi, filetti grigi, piede nero. Nessun font scaricato:
+   «Standard» si usa solo se è installato sul computer di chi legge, altrimenti il font di sistema.
+   Tutto in @media screen: la stampa A4 resta quella del blocco @media print. */
+@media screen {
+  body { --sfondo: #fff; --testo: #000; --filetto: #d3d8d8; font-family: Standard, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 1.0625rem; line-height: 1.5; background: #fff; color: #000; }
+  h1, h2, h3 { text-wrap: balance; }
+  p, li, dd { text-wrap: pretty; }
+  table, .conf-tabella, .riepilogo { font-variant-numeric: tabular-nums; }
+  a { color: #000; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+
+  /* Testata: marchio a sinistra, voci nere senza sottolineatura, quella corrente sottolineata */
+  .testata { border-bottom: 1px solid var(--filetto); }
+  .testata .contenitore { padding-top: 1.1rem; padding-bottom: 1.1rem; gap: .5rem 2.5rem; }
+  .testata .contenitore > a { font-weight: 400; color: #000; text-decoration: none; padding: .25rem 0; }
+  .testata .contenitore > a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+  .testata .contenitore > a:first-of-type, .marchio a { font-weight: 400; font-size: 1.25rem; line-height: 1.15; letter-spacing: -.005em; color: #000; }
+  .nav-principale { gap: .15rem 1.25rem; font-size: 1rem; }
+  .nav-principale a { font-weight: 400; color: #000; text-decoration: none; padding: .25rem 0; }
+  .nav-principale a:hover, .nav-principale a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 1px; }
+  .nav-principale .altro-sito { color: #000; }
+  .briciole { font-size: .9rem; color: var(--testo-2); margin-top: .6rem; }
+  .briciole a { color: var(--testo-2); }
+
+  /* Titoli grandi a peso normale, come nelle pagine Iuav */
+  h1 { font-size: clamp(2.2rem, 5.2vw, 3.6rem); font-weight: 400; letter-spacing: -.015em; line-height: 1.08; margin: 2rem 0 .6rem; }
+  h1 .sigla { font-size: .42em; font-weight: 400; border-radius: 0; padding: .15em .45em; position: relative; top: -.2em; }
+  h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 400; letter-spacing: -.01em; line-height: 1.15; margin-bottom: 1.1rem; align-items: center; }
+  h2 .num { border-radius: 0; font-weight: 400; font-size: .85rem; min-width: 1.7rem; height: 1.7rem; }
+  h3 { font-size: 1.2rem; font-weight: 400; }
+  .originale { font-style: italic; }
+  .sintesi { font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.4; max-width: 46ch; margin: .8rem 0 2rem; }
+  .categoria { background: none; border: 1px solid #000; border-left: 6px solid var(--famiglia); border-radius: 0; padding: .1rem .6rem; font-size: .85rem; }
+
+  /* Sezioni: niente riquadri, separate da un filetto; misura di lettura contenuta */
+  .sezione { background: none; border: 0; border-top: 1px solid #000; border-radius: 0; padding: 1.4rem 0 2.2rem; margin: 0; }
+  .sezione > p, .sezione > ul:not([class]) > li, .sezione > ol:not([class]) > li, .aggiunge > p, .figura-schema figcaption, .compat-nota { max-width: 68ch; }
+  .sezione p { margin: 0 0 .9em; }
+  .sezione p:last-child { margin-bottom: 0; }
+
+  /* Indice della scheda e pillole: rettangoli neri a filo */
+  .indice-scheda ol { gap: .4rem; margin: 1.6rem 0 2rem; }
+  .indice-scheda a, .indice-nav a { border-radius: 0; border-color: #000; color: #000; background: none; font-size: .9rem; }
+  .indice-scheda a:hover, .indice-nav a:hover { background: #000; color: #fff; }
+  .indice-scheda a:hover::before { color: #fff; }
+
+  /* Card */
+  .indice-cat { gap: 0; margin-top: 1.2rem; border-top: 1px solid var(--filetto); border-left: 1px solid var(--filetto); }
+  .indice-cat li { background: none; border: 0; border-right: 1px solid var(--filetto); border-bottom: 1px solid var(--filetto); border-radius: 0; padding: 1.1rem 1.2rem 1.3rem; }
+  .indice-cat li a { font-weight: 400; font-size: 1.2rem; line-height: 1.25; text-decoration: none; }
+  .indice-cat li a::after { border-radius: 0; }
+  .indice-cat li:hover { background: #f2f4f4; }
+  .indice-cat li:hover a { text-decoration: underline; }
+  .indice-cat li span { color: var(--testo-2); font-size: .85rem; margin-top: .2rem; }
+  .indice-link li p { color: #000; font-size: .95rem; margin-top: .5rem; }
+
+  /* Tabelle */
+  th { font-weight: 400; background: #f2f4f4; }
+  th, td { padding: .6rem .7rem; border-bottom-color: var(--filetto); }
+  .tabella-proprieta thead th { background: none; color: var(--testo-2); font-size: .85rem; border-bottom: 1px solid #000; }
+  .valore { font-weight: 400; }
+  dl.nomi dt, .riepilogo dt { font-weight: 400; }
+
+  /* Riquadri */
+  .aggiunge, .si-lavora, .approfondimento, .compat-voce, .card, .legenda, .schema-scorri, .due-gruppi, .schema-passi, .variante-schema, .coppia figure, .didascalie li { border-radius: 0; }
+  .aggiunge { border-left-width: 4px; padding: 1rem 1.25rem; margin-top: 1.6rem; }
+  .aggiunge h3, .aggiunge h2 { font-weight: 400; }
+  .compat-voce { background: none; border-color: var(--filetto); }
+  .prec-succ { border-top-color: #000; margin-top: 3rem; }
+
+  /* Pulsanti a filo */
+  body .controlli button, body .controlli select, body .confronto button, body .conf-pulsante button, body #conf-filtro, body .indice-filtro input { border-radius: 0; border-color: #000; }
+  body .confronto button:hover:not(:disabled), body .conf-pulsante button:hover:not(:disabled) { background: #000; color: #fff; }
+  body .conf-classe { border-radius: 0; }
+
+  /* Vista 3D e schemi */
+  .tela-cornice, .etichetta-3d, .controlli-3d button { border-radius: 0; }
+  .controlli-3d button { border-color: #000; }
+  .controlli-3d button:hover { background: #000; color: #fff; }
+  .controlli-3d button[aria-pressed="true"] { background: #000; color: #fff; }
+  .rimando-fase { border-radius: 0; border-color: #000; color: #000; font-weight: 400; }
+  .rimando-fase:hover { background: #000; color: #fff; }
+  .briciole-pagina { color: var(--testo-2); }
+  .briciole-pagina a { color: var(--testo-2); }
+
+  /* Nuovi materiali */
+  .nm-indice { gap: .4rem; }
+  .nm-indice a { display: inline-block; padding: .3rem .7rem; border: 1px solid #000; text-decoration: none; font-size: .9rem; }
+  .nm-indice a:hover { background: #000; color: #fff; }
+  .nm-titoletto { font-weight: 400; text-decoration: underline; text-underline-offset: .2em; }
+
+  /* Comparatore (regole più specifiche di confronto.css, che resta invariato) */
+  .confronto .conf-scelta, .confronto .conf-risultato { background: none; border: 0; border-top: 1px solid #000; border-radius: 0; padding: 1.4rem 0; }
+  .confronto .conf-tabella-scorri { border-radius: 0; }
+  .confronto .conf-tabella thead th { border-bottom-color: #000; }
+  .conf-gruppo summary, .conf-conteggio, .conf-tabella tbody th, .conf-tabella thead a { font-weight: 400; }
+
+  /* Piede nero a tutta larghezza, come su iuav.it */
+  .piede { background: #000; color: #fff; box-shadow: 0 0 0 100vmax #000; clip-path: inset(0 -100vmax); margin-top: 3rem; padding-top: 2.2rem; padding-bottom: 2.5rem; font-size: .9rem; }
+  .piede hr { display: none; }
+  .piede a, .piede a:hover, .piede a:focus-visible { color: #fff; }
+  .piede :focus-visible { outline-color: #fff; }
+}
+@media screen and (max-width: 560px) {
+  .testata .contenitore { gap: .4rem 1.5rem; }
+  .nav-principale { gap: .1rem 1rem; font-size: .95rem; }
+  .indice-cat li a { font-size: 1.1rem; }
+}
+
+/* ---- Palette nero e giallo: testata nera, filetto nero sopra i titoli ----
+   Giallo #ffd400: mai come testo su fondo chiaro; solo come fondo sotto testo nero (14,6:1),
+   come sottolineatura e come testo sul nero (14,6:1). Fondo bianco, nessuna fascia. Solo schermo. */
+@media screen {
+  body { --giallo: #ffd400; }
+  a { color: #000; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible,
+  .confronto :focus-visible, .conf-pulsante button:focus-visible, .conf-pulsante a:focus-visible,
+  .schema-scorri:focus-visible, .tabella-scorri:focus-visible { outline-color: #000; }
+
+  /* Testata nera */
+  .testata { background: #000; border-bottom: 0; }
+  .testata a, .testata .contenitore > a, .testata .contenitore > a:first-of-type, .marchio a, .nav-principale a, .nav-principale .altro-sito { color: #fff; }
+  .testata span:not(.sr-only) { color: #fff; }
+  .nav-principale a:hover, .nav-principale a[aria-current="page"], .testata .contenitore > a:hover { text-decoration: underline; text-decoration-color: var(--giallo); text-decoration-thickness: 3px; }
+  .testata a:focus-visible { outline-color: var(--giallo); }
+
+  /* Numeri gialli, evidenze gialle */
+  h2 .num { background: var(--giallo); color: #000; }
+  .indice-scheda a:hover, .indice-nav a:hover, .nm-indice a:hover, .rimando-fase:hover,
+  body .confronto button:hover:not(:disabled), body .conf-pulsante button:hover:not(:disabled), .controlli-3d button:hover { background: var(--giallo); border-color: #000; color: #000; }
+  .indice-scheda a:hover::before { color: #000; }
+
+  /* Sezioni su fondo bianco, filetto nero sopra ogni titolo */
+  .sezione, .confronto .conf-scelta, .confronto .conf-risultato { border-top: 0; padding: 2rem 0 2.6rem; }
+  .sezione > h2, .confronto .conf-scelta > h2, .confronto .conf-risultato > h2, .indice-parte > h2 { border-top: 2px solid #000; padding-top: .9rem; margin-bottom: 1.3rem; }
+
+  /* Piede nero con testo giallo */
+  .piede { background: #000; box-shadow: 0 0 0 100vmax #000; color: var(--giallo); margin-top: 1rem; }
+  .piede a, .piede a:hover { color: var(--giallo); }
+  .piede :focus-visible { outline-color: var(--giallo); }
+}
